@@ -1,6 +1,7 @@
 /** Preview-only read access to the existing dashboard; all content writes remain blocked. */
 import { NextRequest, NextResponse } from "next/server";
 import { previewAuth, privateResponse } from "./lib/site-admin-auth";
+import { isAdminPage, protectAdminPage } from "./lib/site-admin-pages";
 import homepage from "./app/data/homepage.json";
 import imageMetadata from "./app/data/images.json";
 import catalogSnapshot from "./app/data/programs.json";
@@ -87,7 +88,10 @@ export async function proxy(request: NextRequest) {
     Object.entries(headers).forEach(([key, value]) => response.headers.set(key, value));
     return response;
   }
-  // Preserve the baseline behavior outside Preview.
+  // Protect production admin pages before rendering, including nested routes.
+  // Preview retains its separate credentials and read-only restrictions above.
+  if (isAdminPage(pathname)) return protectAdminPage(request, routeHeaders);
+  // Preserve public routing outside Preview.
   if (pathname === "/") {
     const url = request.nextUrl.clone();
     const preference = request.cookies.get("cinento_language")?.value;
