@@ -31,6 +31,7 @@ export async function proxy(request: NextRequest) {
       return NextResponse.json({ error: "Mutations are disabled in the UI-only preview." }, { status: 403, headers });
     }
     const privatePage = /^\/(en|tr)\/dashboard\/?$/.test(pathname) ||
+      /^\/(en|tr|fa|ar)\/dashboard\/ai-business\/?$/.test(pathname) ||
       /^\/admin\/content\/?$/.test(pathname) || /^\/(en|tr)\/admin\/images\/?$/.test(pathname);
     if (privatePage) {
       const auth = previewAuth(request);
