@@ -12,7 +12,7 @@ const copy = {
 const langNames={en:"English",tr:"Türkçe",fa:"فارسی",ar:"العربية"};
 const field="mt-2 w-full min-h-11 rounded-lg border border-neutral-700 bg-neutral-950 px-3 text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-yellow-400";
 const button="min-h-11 rounded-lg border border-neutral-600 px-4 py-2 text-sm font-medium hover:bg-neutral-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-yellow-400 disabled:opacity-50";
-export default function BusinessCenter({lang}:{lang:Locale}) {
+export default function BusinessCenter({lang, standaloneDemo = false}:{lang:Locale; standaloneDemo?:boolean}) {
  const t=copy[lang]; const [settings,setSettings]=useState<Settings>(defaultSettings);
  const [records,setRecords]=useState<Opportunity[]>([]);
  const [filter,setFilter]=useState<"all"|Review>("all");
@@ -31,7 +31,7 @@ export default function BusinessCenter({lang}:{lang:Locale}) {
  return <main lang={lang} dir={lang==="fa"||lang==="ar"?"rtl":"ltr"} className="min-h-screen bg-black text-white px-4 py-8 sm:px-8">
   <div className="mx-auto max-w-7xl space-y-6">
    <header className="space-y-4 border-b border-yellow-500/25 pb-6">
-    <div className="flex flex-wrap items-center justify-between gap-3"><Link href="/en/dashboard" className="text-sm text-yellow-400 underline underline-offset-4">{t.dashboard}</Link><nav aria-label="Language" className="flex flex-wrap gap-2">{locales.map(l=><Link aria-current={lang===l?"page":undefined} key={l} href={"/"+l+"/dashboard/ai-business"} className={"rounded-md border px-3 py-2 text-xs "+(lang===l?"border-yellow-500 text-yellow-300":"border-neutral-700 text-neutral-300")}>{langNames[l]}</Link>)}</nav></div>
+    <div className="flex flex-wrap items-center justify-between gap-3">{standaloneDemo ? <span className="text-xs text-yellow-300">{t.demo}</span> : <Link href="/en/dashboard" className="text-sm text-yellow-400 underline underline-offset-4">{t.dashboard}</Link>}<nav aria-label="Language" className="flex flex-wrap gap-2">{locales.map(l=><Link aria-current={lang===l?"page":undefined} key={l} href={"/"+l+(standaloneDemo?"/ai-business-demo":"/dashboard/ai-business")} className={"rounded-md border px-3 py-2 text-xs "+(lang===l?"border-yellow-500 text-yellow-300":"border-neutral-700 text-neutral-300")}>{langNames[l]}</Link>)}</nav></div>
     <p className="text-sm font-semibold tracking-widest text-yellow-400">CINENTO · AI BUSINESS CENTER</p>
     <h1 className="text-3xl font-semibold sm:text-4xl">{t.heading}</h1>
     <p className="text-neutral-300">{t.description}</p>

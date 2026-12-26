@@ -37,3 +37,13 @@ fails closed. Production returns 404.
   full repository regression/build, authenticated deployed preview, browser
   interaction and visual QA remain pending. No TLS verification bypass.
 - No production release authorized by this patch.
+
+## 0.1.0-alpha.2 — independent synthetic showcase
+The new branch has no dedicated preview administrator authentication variables.
+Rather than relaxing the private dashboard, /{en,tr,fa,ar}/ai-business-demo is
+read-only from the server perspective and available only in Preview, for link
+review of fictional records. It contains no dashboard navigation, live sources,
+user records, credentials, CRM or write endpoints. Existing protected routes
+remain unchanged. The showcase must remain synthetic-only (WP-02 must use a
+separate protected component and provider path). Preview deployments may be
+accessible to anyone with their URL; no real data is allowed here.

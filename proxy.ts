@@ -75,6 +75,7 @@ export async function proxy(request: NextRequest) {
       return response;
     }
     const allowed =
+      /^\/(en|tr|fa|ar)\/ai-business-demo\/?$/.test(pathname) || // Standalone synthetic UI only
       /^\/(en|tr|fa|ar)(\/(about|gallery|journal|contact|platforms))?\/?$/.test(pathname) ||
       /^\/(en|tr|fa|ar)\/platforms\/[a-z0-9]+(?:-[a-z0-9]+)*\/?$/.test(pathname) ||
       pathname.startsWith("/_next/static/") ||
