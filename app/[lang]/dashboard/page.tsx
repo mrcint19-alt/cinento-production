@@ -34,12 +34,6 @@ export default function DashboardPage() {
         </div>
 
         <div className="grid gap-6 md:grid-cols-3">
-          {(process.env.VERCEL_ENV === "preview" || (process.env.NODE_ENV === "development" && process.env.CINENTO_AI_DEMO_LOCAL === "1")) && (
-            <Link href="/en/dashboard/ai-business" className="rounded-2xl border border-yellow-500/40 bg-neutral-950/80 p-6 transition hover:border-yellow-500 hover:bg-neutral-900">
-              <h2 className="text-xl font-semibold text-yellow-500">AI Business Center</h2>
-              <p className="mt-3 text-gray-400">Customer acquisition and opportunity review — synthetic sandbox only.</p>
-            </Link>
-          )}
           <Link
             href={process.env.VERCEL_ENV === "preview" ? "/en/platforms" : "/en/dashboard/programs"}
             className="rounded-2xl border border-yellow-500/20 bg-neutral-950/80 p-6 transition hover:border-yellow-500 hover:bg-neutral-900"
@@ -123,6 +117,12 @@ export default function DashboardPage() {
               Coming Soon
             </span>
           </div>
+          {(process.env.VERCEL_ENV === "preview" || (process.env.NODE_ENV === "development" && process.env.CINENTO_AI_DEMO_LOCAL === "1")) && (
+            <Link href="/en/dashboard/ai-business" className="rounded-2xl border border-yellow-500/40 bg-neutral-950/80 p-6 transition hover:border-yellow-500 hover:bg-neutral-900">
+              <h2 className="text-xl font-semibold text-yellow-500">AI Business Center</h2>
+              <p className="mt-3 text-gray-400">Customer acquisition and opportunity review — synthetic sandbox only.</p>
+            </Link>
+          )}
         </div>
 
         <div className="mt-14 flex flex-wrap gap-4">
