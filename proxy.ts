@@ -27,6 +27,11 @@ export async function proxy(request: NextRequest) {
     if ((pathname === "/api/auth/login" || pathname === "/api/auth/logout") && request.method === "POST") {
       return privateResponse(NextResponse.next());
     }
+    // Only the isolated preview authentication recovery endpoints may handle these requests.
+    if ((pathname === "/api/auth/recovery" && request.method === "POST") ||
+        ((pathname === "/api/auth/recovery/callback" || pathname === "/reset-password") && request.method === "GET")) {
+      return privateResponse(NextResponse.next());
+    }
     if (request.method !== "GET" && request.method !== "HEAD") {
       return NextResponse.json({ error: "Mutations are disabled in the UI-only preview." }, { status: 403, headers });
     }
