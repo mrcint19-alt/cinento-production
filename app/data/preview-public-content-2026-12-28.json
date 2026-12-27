@@ -1,0 +1,1575 @@
+{
+  "capturedOn": "2026-12-28 (Asia/Tehran)",
+  "source": "https://www.cinento.net",
+  "homepage": {
+    "ar": {
+      "hero": {
+        "title": "من الفكرة إلى سوق السينما العالمية",
+        "slides": [
+          {
+            "id": "237f502d-5844-407b-b057-99a7863fcbdf",
+            "image": "",
+            "title": "CINENTO",
+            "subtitle": "حيث تتحول الأفكار إلى مشاريع جاهزة للإنتاج السينمائي.",
+            "durationMs": 7000,
+            "primaryCta": "ابدأ مشروعك",
+            "secondaryCta": "استكشف المنصة"
+          },
+          {
+            "id": "56ad223a-5bdc-42cc-8e04-f290f724839f",
+            "image": "https://fmvkuvycnbpvqdorgvxy.supabase.co/storage/v1/object/public/site-homepage-media/hero/be125b3b-37df-481c-85a0-9ecfa410732b.png",
+            "title": "CINENTO STUDIO",
+            "subtitle": "طوّر قصتك، وارسم ملامح فيلمك القادم.",
+            "durationMs": 7000,
+            "primaryCta": "استكشف منصاتنا",
+            "secondaryCta": "ابدأ مشروعك",
+            "primaryCtaHref": "/platforms",
+            "secondaryCtaHref": "#contact"
+          }
+        ],
+        "eyebrow": "CINENTO",
+        "cardTitle": "CINENTO",
+        "primaryCta": "ابدأ مشروعك",
+        "description": "تطوّر CINENTO مشاريع الأفلام والمسلسلات والإعلام من الفكرة إلى العرض الاحترافي، من كتابة السيناريو وإعداد ملف المشروع إلى تقديمه للمستثمرين والأسواق الدولية.",
+        "cardSubtitle": "حيث تتحول الأفكار إلى مشاريع سينمائية جاهزة للانطلاق.",
+        "secondaryCta": "اكتشف المنصات",
+        "primaryCtaHref": "#contact",
+        "primaryCtaIcon": "none",
+        "secondaryCtaHref": "/platforms",
+        "secondaryCtaIcon": "none",
+        "primaryCtaVisible": true,
+        "secondaryCtaVisible": true
+      },
+      "brand": "CINENTO",
+      "footer": {
+        "email": "cinento.tv@gmail.com",
+        "rights": "© ٢٠٢٦ CINENTO. جميع الحقوق محفوظة.",
+        "social": {
+          "website": "https://cinento.net",
+          "linkedin": "https://www.linkedin.com/in/hamid-asghari-6335312a4/",
+          "instagram": "https://instagram.com/cinento.films"
+        },
+        "location": "Istanbul, Turkey",
+        "brandLine": "من الفكرة إلى سوق السينما العالمية",
+        "followTitle": "تابع CINENTO",
+        "contactTitle": "ابدأ مشروعك",
+        "websiteLabel": "Website",
+        "whatsappText": "",
+        "whatsappNumber": ""
+      },
+      "contact": {
+        "title": "هل لديك فكرة لفيلم أو مسلسل؟",
+        "subtitle": "عرّفنا بمشروعك لنتحدث عن تطويره وتجهيزه للسوق.",
+        "buttonLabel": "إرسال طلب المشروع",
+        "whatsappLabel": "واتساب",
+        "namePlaceholder": "اسمك",
+        "emailPlaceholder": "بريدك الإلكتروني",
+        "messagePlaceholder": "حدثنا عن مشروعك..."
+      },
+      "gallery": {
+        "items": [
+          "تطوير الأفلام",
+          "الإنتاج السينمائي",
+          "العرض الدولي"
+        ],
+        "title": "معرض CINENTO",
+        "subtitle": "صور تعكس هويتنا السينمائية وأعمالنا وعروضنا المهنية."
+      },
+      "journal": [
+        {
+          "title": "لماذا تتوقف بعض المشاريع قبل الإنتاج؟",
+          "description": "غياب خطة التطوير والهيكل الواضح والموقع المناسب في السوق قد يعرقل حتى الأفكار الجيدة."
+        },
+        {
+          "title": "كيف يتحول السيناريو إلى مشروع إنتاج؟",
+          "description": "يتطلب ذلك تطويراً مهنياً وملفاً متكاملاً وتوافقاً مع احتياجات الصناعة."
+        },
+        {
+          "title": "كيف تصل الفكرة السينمائية إلى السوق؟",
+          "description": "فهم الجمهور وتحديد موقع المشروع وطريقة عرضه عوامل أساسية."
+        }
+      ],
+      "process": {
+        "steps": [
+          {
+            "title": "شارك فكرتك",
+            "description": "أخبرنا بنوع المشروع وقصته والمرحلة التي وصل إليها."
+          },
+          {
+            "title": "حدّد خطة التطوير",
+            "description": "نراجع المواد ونتفق على نطاق العمل المناسب."
+          },
+          {
+            "title": "جهّز ملف المشروع",
+            "description": "نطوّر القصة ومواد العرض للخطوة التالية."
+          }
+        ],
+        "title": "اعمل مع CINENTO",
+        "subtitle": "خطوات واضحة من اللقاء الأول إلى مشروع جاهز للتقديم."
+      },
+      "services": {
+        "items": [
+          {
+            "title": "تطوير القصص والسيناريوهات",
+            "description": "تقدم CINENTO خدمات شاملة لتطوير القصص والسيناريوهات للأفلام الروائية والمسلسلات التلفزيونية والأفلام الوثائقية والقصيرة والإنتاجات الرقمية. تجمع عمليتنا الإبداعية بين ابتكار الأفكار الأصلية والبحث السردي وبناء الحبكة وتطوير الشخصيات والكتابة الاحترافية لتحويل الأفكار إلى مشاريع بصرية مؤثرة.",
+            "fullDescription": "تقدم CINENTO خدمات إبداعية متكاملة تهدف إلى تحويل الأفكار الأصلية إلى مشاريع سينمائية وتلفزيونية ذات بناء احترافي وقابلة للتطوير والإنتاج للأسواق المحلية والدولية.\n\nتشمل خدماتنا ابتكار المفاهيم، والبحث القصصي، وكتابة الجملة التعريفية المختصرة (Logline)، والملخصات والمعالجات الدرامية، وبناء الهيكل السردي، وتطوير الشخصيات، وكتابة الحوارات، وإعداد مسودات السيناريو، والتحليل الدرامي، والمراجعات الإبداعية.\n\nوفي مجال المسلسلات التلفزيونية والمنصات الرقمية، نعمل على تطوير فكرة المسلسل وإعداد الدليل الشامل للمسلسل (Series Bible)، وكتابة الحلقة التجريبية، وملخصات الحلقات، والمسارات الدرامية للمواسم، وتطور الشخصيات على المدى الطويل.\n\nأما في الأفلام الروائية والوثائقية والقصيرة، فنصمم عملية التطوير بما يتناسب مع النوع الفني والجمهور المستهدف ومتطلبات الإنتاج.\n\nكما تشمل مجالات عملنا الاقتباس من الأعمال الأدبية، وتطوير القصص متعددة اللغات، وإعداد المحتوى الإبداعي لمشاريع الإنتاج المشترك الدولي، والوثائق اللازمة لتقديم المشاريع.\n\nنسعى من خلال التعاون مع الكتّاب والمخرجين والمنتجين إلى تطوير أعمال ذات أساس درامي متين وهوية ثقافية أصيلة وإمكانات إنتاجية وجاذبية للجمهور الدولي.",
+            "shortDescription": "من الفكرة الأصلية إلى السيناريو الجاهز للإنتاج، نطور قصصاً متميزة للسينما والتلفزيون والمنصات الرقمية العالمية."
+          },
+          {
+            "title": "إعداد العروض السينمائية وتجهيز المشاريع والاستثمار",
+            "description": "تساعد CINENTO صناع الأفلام والمنتجين ورواد الأعمال الإبداعية على تحويل أفكارهم إلى مشاريع سمعية بصرية منظمة وجاهزة للعرض على المستثمرين. تشمل خدماتنا إعداد العروض السينمائية الاحترافية (Pitch Deck)، وملفات المشاريع، والمعالجات الإبداعية، والميزانيات الأولية، واستراتيجيات التمويل، ومواد التقديم للمستثمرين والمنصات الرقمية وشركاء الإنتاج المشترك الدولي.",
+            "fullDescription": "تقدم CINENTO خدمات استراتيجية لإعداد المشاريع وتجهيز ملفاتها، تجمع بين الرؤية الإبداعية والتخطيط الإنتاجي والتواصل المهني مع المستثمرين والشركاء.\n\nتشمل خدماتنا تصميم العروض السينمائية (Pitch Deck)، وإعداد ملفات المشاريع، والجمل التعريفية والملخصات والمعالجات الدرامية، والمراجع البصرية، وبيانات المخرج والمنتج، وتحليل الجمهور المستهدف، والميزانيات الإنتاجية الأولية، وخطط التمويل، والعروض الموجهة للمستثمرين.\n\nنساعد صناع الأفلام والمنتجين على تنظيم الجوانب الفنية والتنفيذية والتجارية للمشروع ضمن ملف متكامل مناسب للمناقشات مع المستثمرين وشركات الإنتاج والقنوات التلفزيونية والمنصات الرقمية والموزعين والشركاء الدوليين المحتملين.\n\nوفي مشاريع الإنتاج المشترك الدولي، نركز على نماذج الشراكة الأولية، وسيناريوهات التمويل، والاعتبارات المتعلقة ببلدان الإنتاج، وتحديد موقع المشروع في السوق، والتحضير للاجتماعات المهنية.\n\nكما نقدم خدمات إعداد خطط تطوير المشاريع، وعرض الميزانيات، ودراسة افتراضات نماذج الإيرادات، وتجهيز الوثائق الخاصة بمناقشات الاستثمار. وتخضع التوقعات المالية وهياكل الشراكة للتحقق وفقاً لبيانات كل مشروع.\n\nهدفنا تعزيز وضوح المشاريع ومصداقيتها واستعدادها للتقييم المهني ومناقشات التمويل والتعاون الدولي، دون ضمان الحصول على الاستثمار أو التوزيع.",
+            "shortDescription": "عروض استثمارية احترافية وملفات مشاريع وميزانيات واستراتيجيات تمويل للأفلام والتلفزيون والإنتاج المشترك الدولي."
+          },
+          {
+            "title": "إنتاج الأفلام والتلفزيون والأفلام الوثائقية",
+            "description": "تقدم CINENTO خدمات متكاملة لإنتاج الأفلام السينمائية والمسلسلات التلفزيونية والأفلام الوثائقية والمحتوى الرقمي، بدءاً من مراحل التطوير الأولى وحتى التسليم النهائي. يجمع نهجنا الإنتاجي بين الرؤية الفنية والتخطيط المهني والتعاون الإبداعي والإدارة الفعالة لعمليات الإنتاج.",
+            "fullDescription": "تقدم CINENTO خدمات إنتاج سمعي بصري متكاملة للأفلام الروائية الطويلة والمسلسلات التلفزيونية والأفلام القصيرة والوثائقية ومسلسلات الإنترنت ومشاريع الإعلام الرقمي.\n\nتشمل مراحل العمل تطوير المشروع، والتخطيط الإنتاجي، وإعداد الميزانيات الأولية، والجداول الزمنية للتصوير، والبحث عن مواقع التصوير، واختيار الممثلين، وتنسيق فرق العمل، والتصميم الإنتاجي، وتنظيم عمليات التصوير، وإدارة العمل في مواقع الإنتاج.\n\nوخلال التصوير، نركز على التنسيق بين المخرجين والمنتجين والممثلين والفرق التقنية والأقسام الإبداعية بما يدعم الأهداف الفنية والتنفيذية للمشروع.\n\nكما يمكن أن تشمل خدمات ما بعد الإنتاج، وفقاً للنطاق المتفق عليه، تنسيق المونتاج، وتصميم الصوت، وتصحيح الألوان، وإعداد الترجمة، والتوطين اللغوي، والمواد الترويجية، والتخطيط للتسليم النهائي.\n\nندعم الإنتاجات الأصلية والمشاريع المنفذة بتكليف والإنتاجات المشتركة الدولية، مع الاهتمام بالتعاون متعدد اللغات والخصوصية الثقافية وإمكانات التنفيذ وتوقعات الجمهور.\n\nهدف CINENTO هو الجمع بين السرد السينمائي القوي وعمليات الإنتاج المنظمة، لمساعدة المشاريع الإبداعية على الانتقال من مرحلة التطوير إلى أعمال سمعية بصرية مكتملة.",
+            "shortDescription": "خدمات إنتاج إبداعية واحترافية للأفلام الروائية والمسلسلات والوثائقيات والأفلام القصيرة والمحتوى الرقمي."
+          }
+        ],
+        "title": "كيف نساعدك",
+        "subtitle": "تساعد CINENTO صنّاع الأفلام والمنتجين وكتّاب السيناريو والمستثمرين على تحويل الأفكار الإبداعية إلى مشاريع احترافية قادرة على المنافسة دولياً. من تطوير القصص والسيناريوهات إلى إعداد ملفات العرض للمستثمرين وتخطيط الإنتاج واستراتيجيات الإنتاج المشترك الدولي، نجمع بين الخبرة السينمائية وأدوات الذكاء الاصطناعي والشراكات العالمية لدعم المشاريع الإبداعية وتحويلها إلى أعمال قابلة للتنفيذ."
+      },
+      "whatWeDo": {
+        "items": [
+          "سيننتو (CINENTO) منظومة دولية متكاملة في مجالات السينما والإعلام والتكنولوجيا، تجمع بين فن سرد القصص الإبداعية والابتكار الرقمي.",
+          "نعمل على تطوير الأفلام السينمائية الأصلية والمسلسلات التلفزيونية والأفلام الوثائقية والإنتاجات المشتركة الدولية، وندعم المشاريع منذ مرحلة الفكرة وحتى الإنتاج والتوزيع على المستوى العالمي.",
+          "من خلال CINENTO AI وCINENTO WATCH وCINENTO TALENT & ACADEMY وCINENTO SUITE، نجمع بين أدوات صناعة الأفلام المدعومة بالذكاء الاصطناعي، ومنصات البث الرقمي، وتطوير المواهب، والحلول التكنولوجية المتكاملة.",
+          "تتمثل رسالتنا في تمكين صنّاع القصص، وبناء جسور التعاون بين الصناعات الإبداعية الدولية، وتحويل الأفكار المبتكرة إلى إنتاجات احترافية وفرص عالمية."
+        ],
+        "title": "ماذا نقدم"
+      },
+      "ecosystem": {
+        "title": "منظومة CINENTO",
+        "subtitle": "نجمع تطوير الأفلام وأدوات الذكاء الاصطناعي واستراتيجية الإنتاج والتقديم العالمي في منظومة واحدة متكاملة."
+      },
+      "platforms": [
+        {
+          "title": "CINENTO Films",
+          "description": "أفلام ومسلسلات يجري تطويرها للأسواق المحلية والدولية."
+        },
+        {
+          "title": "CINENTO AI Studio",
+          "description": "أدوات ذكاء اصطناعي للسيناريو وتقديم المشاريع والتطوير الاحترافي."
+        },
+        {
+          "title": "CINENTO Watch",
+          "description": "منصة مستقلة لعرض أعمال مختارة ومحتوى سينمائي."
+        },
+        {
+          "title": "CINENTO Budget Engine",
+          "description": "أداة لتخطيط الإنتاج وتقدير التكاليف انطلاقاً من بنية السيناريو."
+        }
+      ],
+      "whyCinento": {
+        "items": [
+          "الخبرة الإبداعية والتقنية — الجمع بين فن السرد السينمائي والتقنيات الرقمية المتقدمة",
+          "تطوير المشاريع من البداية إلى النهاية — دعم المشاريع من الفكرة الأصلية إلى إعدادها للإنتاج",
+          "الابتكار المدعوم بالذكاء الاصطناعي — أدوات ذكية للسيناريو والميزانيات وسير العمل الإبداعي",
+          "التعاون الدولي — ربط صنّاع الأفلام والمنتجين والشركاء المبدعين عبر الحدود",
+          "مشاريع جاهزة للعرض على المستثمرين — ملفات عروض احترافية وتخطيط استراتيجي للإنتاج",
+          "منظومة CINENTO المتكاملة — الجمع بين إنتاج الأفلام والذكاء الاصطناعي والبث الرقمي والمواهب والبرمجيات"
+        ],
+        "title": "لماذا CINENTO"
+      },
+      "journalSection": {
+        "title": "رؤى في تطوير السينما"
+      },
+      "featuredProjects": {
+        "items": [
+          {
+            "id": "project-1",
+            "role": "الإنتاج وتطوير المشروع",
+            "image": "https://fmvkuvycnbpvqdorgvxy.supabase.co/storage/v1/object/public/site-homepage-media/projects/1f7d5ee2-94df-4f67-9528-6b97c40b59c1.jpg",
+            "title": "النسر في الثلج",
+            "status": "قيد التطوير",
+            "description": "في المناظر الطبيعية القاسية لشرق تركيا، ينطلق أراس، الأخ الأصغر، في رحلة محفوفة بالمخاطر لكشف الحقيقة بعد مأساة عائلية عنيفة واختفاء أخته الغامض. ومع ظهور أسرار الماضي المدفونة، يتحول بحثه إلى صراع لا يرحم بين العدالة والولاء والانتقام."
+          },
+          {
+            "id": "project-2",
+            "role": "تطوير المشروع والإنتاج المشترك الدولي",
+            "image": "https://fmvkuvycnbpvqdorgvxy.supabase.co/storage/v1/object/public/site-homepage-media/projects/abc6e400-da13-4d45-8af0-30256417d694.png",
+            "title": "المهاجرون الصامتون",
+            "status": "قيد التطوير",
+            "description": "المهاجرون الصامتون دراما إنسانية مؤثرة تستكشف القصص غير المروية لأشخاص أُجبروا على مغادرة أوطانهم بحثاً عن الأمان والكرامة ومستقبل أفضل. ومن خلال حكايات مترابطة تعبر الحدود، يتناول الفيلم النزوح والهوية والفراق وقدرة الإنسان على الصمود، في رحلة سينمائية عن الأمل والبقاء والانتماء في عالم تفرقه الحدود."
+          },
+          {
+            "id": "project-3",
+            "role": "الإنتاج السينمائي وتطوير المشاريع الدولية",
+            "image": "https://fmvkuvycnbpvqdorgvxy.supabase.co/storage/v1/object/public/site-homepage-media/projects/04f1d5a5-c3d4-4865-9f66-665834c07390.png",
+            "title": "المخيم | المعسكر المظلم",
+            "status": "مكتمل",
+            "description": "المخيم دراما إنسانية مؤثرة تتناول حياة مهاجرين عالقين داخل مركز احتجاز. ومن خلال قصص البقاء وعدم اليقين والفراق والصمود، يكشف الفيلم الآثار النفسية والعاطفية للنزوح والبحث عن الحرية، ويقدم رؤية درامية قوية عن الكرامة الإنسانية والعدالة والأمل."
+          }
+        ],
+        "title": "مشاريع مختارة",
+        "subtitle": "لمحة عن أعمال CINENTO السينمائية والتلفزيونية."
+      }
+    },
+    "en": {
+      "hero": {
+        "title": "From Idea to International Film Market",
+        "slides": [
+          {
+            "id": "237f502d-5844-407b-b057-99a7863fcbdf",
+            "image": "",
+            "title": "CINENTO",
+            "subtitle": "Where Ideas Become Film-Ready Projects.",
+            "durationMs": 7000,
+            "primaryCta": "\tStart Your Project",
+            "secondaryCta": "Explore Platform"
+          },
+          {
+            "id": "56ad223a-5bdc-42cc-8e04-f290f724839f",
+            "image": "https://fmvkuvycnbpvqdorgvxy.supabase.co/storage/v1/object/public/site-homepage-media/hero/be125b3b-37df-481c-85a0-9ecfa410732b.png",
+            "title": "CINENTO STUDIO",
+            "subtitle": "Develop Your Story. Shape Your Next Film.",
+            "durationMs": 7000,
+            "primaryCta": "Explore Our Platforms",
+            "secondaryCta": "\tStart Your Project",
+            "primaryCtaHref": "/platforms",
+            "secondaryCtaHref": "#contact"
+          }
+        ],
+        "eyebrow": "CINENTO",
+        "cardTitle": "CINENTO",
+        "primaryCta": "Start Your Project",
+        "description": "CINENTO connects cinema, artificial intelligence, and digital innovation to transform creative ideas into international opportunities. From film and series development to production, AI-powered filmmaking tools, digital platforms, and global partnerships, we bring stories and technology together.",
+        "cardSubtitle": "Where Ideas Become Film-Ready Projects.",
+        "secondaryCta": "Explore Platform",
+        "primaryCtaHref": "#contact",
+        "primaryCtaIcon": "none",
+        "secondaryCtaHref": "/platforms",
+        "secondaryCtaIcon": "none",
+        "primaryCtaVisible": true,
+        "secondaryCtaVisible": true
+      },
+      "brand": "CINENTO",
+      "footer": {
+        "email": "cinento.tv@gmail.com",
+        "rights": "© 2026 CINENTO. All rights reserved.",
+        "social": {
+          "website": "https://cinento.net",
+          "linkedin": "https://www.linkedin.com/in/hamid-asghari-6335312a4/",
+          "instagram": "https://instagram.com/cinento.films"
+        },
+        "location": "Istanbul, Turkey",
+        "brandLine": "From Idea to International Film Market",
+        "followTitle": "Follow CINENTO",
+        "contactTitle": "Start Your Project",
+        "websiteLabel": "Website",
+        "whatsappText": "",
+        "whatsappNumber": ""
+      },
+      "contact": {
+        "title": "Have a Film or Series Idea?",
+        "subtitle": "Send us your project concept and we will help you develop it into a professional, market-ready package.",
+        "buttonLabel": "Prepare message",
+        "whatsappLabel": "Chat on WhatsApp",
+        "namePlaceholder": "Your Name",
+        "emailPlaceholder": "Your Email",
+        "messagePlaceholder": "Tell us about your project..."
+      },
+      "gallery": {
+        "items": [
+          "Film development",
+          "Cinematic production",
+          "International presentation"
+        ],
+        "title": "CINENTO  Gallery",
+        "subtitle": ""
+      },
+      "journal": [
+        {
+          "title": "Why Most Film Projects Fail Before Production",
+          "description": "Most film projects never reach production — not because of weak ideas, but due to lack of structure, development strategy, and market positioning."
+        },
+        {
+          "title": "Why Most Scripts Never Become Films",
+          "description": "A strong script is not enough. Without professional development, packaging, and industry alignment, most screenplays remain unrealized ideas."
+        },
+        {
+          "title": "Why Most Film Ideas Fail in the Market",
+          "description": "Even good ideas fail when they are not designed for the market. Understanding audience, positioning, and presentation is key to success."
+        }
+      ],
+      "process": {
+        "steps": [
+          {
+            "title": "Share your idea",
+            "description": "Tell us the format, story and current stage of your project."
+          },
+          {
+            "title": "Define the development plan",
+            "description": "We review the material and agree on the right scope of work."
+          },
+          {
+            "title": "Build the package",
+            "description": "Develop the story and presentation materials for the next conversation."
+          }
+        ],
+        "title": "Work With CINENTO",
+        "subtitle": "A clear path from first conversation to a presentation-ready project."
+      },
+      "services": {
+        "items": [
+          {
+            "title": "Story & Screenplay Development",
+            "description": "CINENTO provides comprehensive story and screenplay development services for feature films, television series, documentaries, short films, and digital productions.\n\nOur creative development process includes original concept creation, story research, logline and synopsis writing, treatment development, narrative structure, character design, dialogue refinement, script analysis, and professional screenplay preparation.\n\nWe work to transform promising creative ideas into compelling, production-ready projects with strong artistic identities, clear dramatic structures, and international audience potential.\n\nBy combining cinematic storytelling expertise with AI-assisted creative tools, we help writers, directors, and producers develop original, engaging, and professionally structured screenplays suitable for international production and presentation.",
+            "fullDescription": "CINENTO offers an integrated creative development service designed to transform original ideas into professionally structured screen projects for domestic and international audiences.\n\nOur services cover concept creation, story research, logline and synopsis writing, treatments, narrative structure, character arcs, dialogue development, screenplay drafting, script editing, and creative revision.\n\nFor television and streaming projects, we develop series concepts, series bibles, pilot scripts, episode outlines, season arcs, and long-term character journeys. For feature films, documentaries, and short films, we adapt our development process to the project's format, genre, audience, and production objectives.\n\nWe also support literary adaptations, multilingual story development, international co-production preparation, and creative documentation for project presentations.\n\nThrough close collaboration with writers, directors, and producers, CINENTO aims to develop distinctive stories with strong dramatic foundations, cultural authenticity, production feasibility, and international audience potential.",
+            "shortDescription": "From original ideas to production-ready screenplays, CINENTO develops compelling stories for cinema, television, and global digital platforms."
+          },
+          {
+            "title": "Pitch Decks, Project Packaging & Investment",
+            "description": "CINENTO helps filmmakers, producers, and creative entrepreneurs transform their ideas into professionally structured and investment-ready audiovisual projects.\n\nOur services include cinematic pitch deck development, project dossiers, creative treatments, production budgeting, financing strategies, business models, market positioning, revenue scenarios, and professional investor presentations.\n\nWe focus on presenting each project through a balanced combination of artistic vision, production feasibility, commercial potential, and international market opportunities.\n\nOur goal is to strengthen communication between creative professionals, production partners, broadcasters, streaming platforms, and potential investors, supporting informed decisions and sustainable project development.",
+            "fullDescription": "CINENTO provides strategic project packaging and presentation services that connect creative storytelling with production planning and investment communication.\n\nOur services include cinematic pitch deck design, project dossiers, loglines, synopses, treatments, visual references, director's and producer's statements, target audience analysis, preliminary production budgets, financing plans, and investment presentation materials.\n\nWe help filmmakers and producers organize the creative, operational, and commercial components of a project into a coherent package suitable for discussions with investors, production companies, broadcasters, streaming platforms, distributors, and potential international partners.\n\nFor international co-productions, our approach includes preliminary partnership structures, financing scenarios, production territory considerations, market positioning, and preparation for professional project meetings.\n\nWe also support project development roadmaps, budget presentation, revenue model assumptions, and investor-oriented documentation. Financial projections and partnership structures are prepared according to the specific project's available information and require appropriate verification.\n\nOur objective is to make audiovisual projects clearer, more credible, and better prepared for professional evaluation, financing discussions, and international collaboration. Investment or distribution outcomes are not guaranteed.",
+            "shortDescription": "Professional pitch decks, project packaging, budgets, and investment strategies for film, television, and international co-productions."
+          },
+          {
+            "title": "Film, Television & Documentary Production",
+            "description": "CINENTO provides comprehensive film, television, documentary, and digital content production services, supporting creative projects from initial development to final delivery.\n\nOur production capabilities encompass feature films, television series, short films, documentaries, web series, branded audiovisual content, and international co-productions.\n\nWe support every major stage of the production process, including creative development, pre-production planning, script breakdown, production budgeting, scheduling, casting, location scouting, crew coordination, directing, cinematography planning, sound production, and production management.\n\nDuring post-production, we coordinate editing, sound design, color grading, visual effects, subtitling, dubbing, and preparation of professional delivery materials for festivals, broadcasters, streaming platforms, and international distribution partners.\n\nBy combining cinematic storytelling, professional production workflows, innovative digital technologies, and international collaboration, CINENTO aims to deliver high-quality audiovisual projects with strong creative identities and commercial potential.\n\nOur approach emphasizes artistic excellence, operational efficiency, transparent production planning, and the development of sustainable partnerships between filmmakers, producers, creative professionals, and investors.",
+            "fullDescription": "CINENTO offers integrated audiovisual production services for feature films, television series, short films, documentaries, web series, and digital media projects.\n\nOur production workflow covers concept development, production planning, preliminary budgeting, scheduling, location research, casting, crew coordination, production design, filming logistics, and on-set production management.\n\nDuring production, we focus on coordination between directors, producers, performers, technical teams, and creative departments to support the project's artistic and operational goals.\n\nOur post-production support may include editing coordination, sound design, color grading, subtitling, localization, promotional material preparation, and delivery planning according to the project's agreed scope.\n\nWe support original productions, commissioned projects, and international co-productions, with attention to multilingual collaboration, cultural context, production feasibility, and audience expectations.\n\nCINENTO's objective is to combine strong cinematic storytelling with structured production processes, helping creative projects progress from development to completed audiovisual works.",
+            "shortDescription": "Creative and professional production services for feature films, television series, documentaries, short films, and digital content."
+          }
+        ],
+        "title": "How We Help ",
+        "subtitle": "CINENTO is an international film, media, and creative technology ecosystem dedicated to transforming original ideas into compelling stories, professional audiovisual productions, innovative digital solutions, and globally competitive projects.\n\nWe support filmmakers, screenwriters, directors, producers, actors, production companies, broadcasters, streaming platforms, educational institutions, and investors throughout the entire creative and commercial lifecycle of their projects.\n\nFrom concept development, screenwriting, casting, and film production to international co-production, artificial intelligence, post-production, digital distribution, and investment planning, CINENTO combines cinematic expertise with emerging technologies and global collaboration.\n\nThrough CINENTO STUDIO, CINENTO AI STUDIO, CINENTO WATCH, CINENTO SUITE, and CINENTO TALENT & ACADEMY, we are developing an integrated environment where creativity, technology, education, production, and business development work together.\n\nOur mission is to empower creative professionals, build sustainable international partnerships, develop commercially viable projects, and connect meaningful stories with audiences around the world."
+      },
+      "whatWeDo": {
+        "items": [
+          "CINENTO is an international film, media, and technology ecosystem connecting creative storytelling with digital innovation.",
+          "We develop original films, television series, documentaries, and international co-productions, supporting projects from concept development to production and global distribution.",
+          "Through CINENTO AI, CINENTO WATCH, CINENTO TALENT & ACADEMY, and CINENTO SUITE, we bring together intelligent filmmaking tools, digital streaming, talent development, and integrated technology solutions.",
+          "Our mission is to empower storytellers, connect international creative industries, and transform innovative ideas into professional productions and global opportunities."
+        ],
+        "title": "What We Do"
+      },
+      "ecosystem": {
+        "title": "CINENTO Ecosystem",
+        "subtitle": "CINENTO is an integrated ecosystem connecting film production, artificial intelligence, digital streaming, talent development, and creative business solutions. Through CINENTO AI, WATCH, STUDIO, SUITE, and TALENT, we bring together the tools, platforms, and international partnerships needed to develop, produce, manage, and distribute creative projects."
+      },
+      "platforms": [
+        {
+          "title": "CINENTO FILMS",
+          "description": "Original films, series, and co-productions developed for local and international markets."
+        },
+        {
+          "title": "CINENTO AI STUDIO",
+          "description": "AI-powered tools for screenplay writing, pitch deck creation, and professional project development."
+        },
+        {
+          "title": "CINENTO WATCH",
+          "description": "CINENTO’s digital streaming platform for films, series, documentaries, and original productions. Built to connect cinematic content with audiences through an evolving online viewing experience."
+        },
+        {
+          "title": "CINENTO BUDGET ENGINE",
+          "description": "An intelligent budgeting system that transforms screenplay structure into detailed production cost estimates, enabling accurate planning and investor-ready financial presentations."
+        }
+      ],
+      "whyCinento": {
+        "items": [
+          "Creative & Technical Expertise — Combining cinematic storytelling with advanced digital technologies",
+          "End-to-End Project Development — Supporting projects from original concept to production-ready presentation",
+          "AI-Powered Innovation — Intelligent tools for screenwriting, budgeting, and creative production workflows",
+          "International Collaboration — Connecting filmmakers, producers, and creative partners across borders",
+          "Investor-Ready Projects — Professional pitch decks, project dossiers, and strategic production planning",
+          "Integrated CINENTO Ecosystem — Bringing together film production, AI, streaming, talent, and digital solutions"
+        ],
+        "title": "Why CINENTO"
+      },
+      "journalSection": {
+        "title": "Insights on Film Development"
+      },
+      "featuredProjects": {
+        "items": [
+          {
+            "id": "project-1",
+            "role": "Producer / Project Development",
+            "image": "https://fmvkuvycnbpvqdorgvxy.supabase.co/storage/v1/object/public/site-homepage-media/projects/1f7d5ee2-94df-4f67-9528-6b97c40b59c1.jpg",
+            "title": "KARTAL KARDA | EAGLE IN THE SNOW",
+            "status": "In Development",
+            "description": "A gripping action thriller set against the unforgiving landscapes of Eastern Türkiye. Haunted by a violent family tragedy and the mysterious disappearance of his younger sister, Aras embarks on a dangerous journey to uncover the truth. As buried secrets emerge, his search becomes a relentless struggle between justice, loyalty and revenge.\n\n"
+          },
+          {
+            "id": "project-2",
+            "role": "Project Development / International Co-Production",
+            "image": "https://fmvkuvycnbpvqdorgvxy.supabase.co/storage/v1/object/public/site-homepage-media/projects/abc6e400-da13-4d45-8af0-30256417d694.png",
+            "title": "SILENT MIGRANTS | GÖÇMENLER",
+            "status": "In Development",
+            "description": "Silent Migrants is a powerful human drama exploring the untold stories of individuals forced to leave their homes in search of safety, dignity, and a better future. Through interconnected journeys across borders, the project examines displacement, identity, family separation, and the resilience of the human spirit. A cinematic exploration of hope, survival, and belonging in a world divided by borders."
+          },
+          {
+            "id": "project-3",
+            "role": "Film Production / International Project Development",
+            "image": "https://fmvkuvycnbpvqdorgvxy.supabase.co/storage/v1/object/public/site-homepage-media/projects/04f1d5a5-c3d4-4865-9f66-665834c07390.png",
+            "title": "CAMP | KARANLIK KAMP",
+            "status": "Completed",
+            "description": "CAMP is a gripping human drama exploring the lives of migrants caught within a detention system. Through stories of survival, uncertainty, separation, and resilience, the film reveals the emotional and psychological struggles of individuals confronting displacement and the search for freedom. A powerful cinematic exploration of human dignity, justice, and hope."
+          }
+        ],
+        "title": "Selected Projects",
+        "subtitle": "A closer look at CINENTO's film and series work."
+      }
+    },
+    "fa": {
+      "hero": {
+        "title": "از ایده تا بازار بین‌المللی فیلم",
+        "slides": [
+          {
+            "id": "237f502d-5844-407b-b057-99a7863fcbdf",
+            "image": "",
+            "title": "CINENTO",
+            "subtitle": "جایی که ایده‌ها به پروژه‌های آمادهٔ فیلم‌سازی تبدیل می‌شوند.",
+            "durationMs": 7000,
+            "primaryCta": "پروژه‌ات را آغاز کن",
+            "secondaryCta": "پلتفرم را کشف کن"
+          },
+          {
+            "id": "56ad223a-5bdc-42cc-8e04-f290f724839f",
+            "image": "https://fmvkuvycnbpvqdorgvxy.supabase.co/storage/v1/object/public/site-homepage-media/hero/be125b3b-37df-481c-85a0-9ecfa410732b.png",
+            "title": "CINENTO STUDIO",
+            "subtitle": "داستانت را توسعه بده؛ به فیلم بعدی‌ات شکل بده.",
+            "durationMs": 7000,
+            "primaryCta": "پلتفرم‌های ما را ببین",
+            "secondaryCta": "پروژه‌ات را آغاز کن",
+            "primaryCtaHref": "/platforms",
+            "secondaryCtaHref": "#contact"
+          }
+        ],
+        "eyebrow": "CINENTO",
+        "cardTitle": "CINENTO",
+        "primaryCta": "پروژه‌تان را آغاز کنید",
+        "description": "CINENTO پروژه‌های فیلم، سریال و رسانه را از ایده تا ارائه حرفه‌ای توسعه می‌دهد؛ از فیلمنامه و طراحی بسته معرفی تا آماده‌سازی برای سرمایه‌گذاران و بازارهای بین‌المللی.",
+        "cardSubtitle": "جایی که ایده‌ها به پروژه‌های آماده تولید تبدیل می‌شوند.",
+        "secondaryCta": "پلتفرم‌ها را ببینید",
+        "primaryCtaHref": "#contact",
+        "primaryCtaIcon": "none",
+        "secondaryCtaHref": "/platforms",
+        "secondaryCtaIcon": "none",
+        "primaryCtaVisible": true,
+        "secondaryCtaVisible": true
+      },
+      "brand": "CINENTO",
+      "footer": {
+        "email": "cinento.tv@gmail.com",
+        "rights": "© ۲۰۲۶ CINENTO. تمامی حقوق محفوظ است.",
+        "social": {
+          "website": "https://cinento.net",
+          "linkedin": "https://www.linkedin.com/in/hamid-asghari-6335312a4/",
+          "instagram": "https://instagram.com/cinento.films"
+        },
+        "location": "Istanbul, Turkey",
+        "brandLine": "از ایده تا بازار بین‌المللی فیلم",
+        "followTitle": "CINENTO را دنبال کنید",
+        "contactTitle": "آغاز همکاری",
+        "websiteLabel": "Website",
+        "whatsappText": "",
+        "whatsappNumber": ""
+      },
+      "contact": {
+        "title": "ایده فیلم یا سریال دارید؟",
+        "subtitle": "پروژه خود را معرفی کنید تا درباره توسعه و آماده‌سازی آن برای بازار گفت‌وگو کنیم.",
+        "buttonLabel": "ارسال درخواست پروژه",
+        "whatsappLabel": "واتساپ",
+        "namePlaceholder": "نام شما",
+        "emailPlaceholder": "ایمیل شما",
+        "messagePlaceholder": "درباره پروژه‌تان بنویسید..."
+      },
+      "gallery": {
+        "items": [
+          "توسعه فیلم",
+          "تولید سینمایی",
+          "ارائه بین‌المللی"
+        ],
+        "title": "گالری CINENTO",
+        "subtitle": "تصاویری از هویت سینمایی، فعالیت‌ها و ارائه‌های حرفه‌ای ما."
+      },
+      "journal": [
+        {
+          "title": "چرا بعضی پروژه‌ها پیش از تولید متوقف می‌شوند؟",
+          "description": "نبود ساختار توسعه، راهبرد و جایگاه روشن در بازار می‌تواند مانع پیشرفت ایده‌های خوب شود."
+        },
+        {
+          "title": "چگونه فیلمنامه به پروژه تولیدی تبدیل می‌شود؟",
+          "description": "توسعه حرفه‌ای، بسته‌بندی و هماهنگی با نیازهای صنعت در کنار فیلمنامه اهمیت دارند."
+        },
+        {
+          "title": "ایده سینمایی چگونه به بازار راه پیدا می‌کند؟",
+          "description": "شناخت مخاطب، جایگاه‌یابی و ارائه مناسب برای ورود به بازار ضروری است."
+        }
+      ],
+      "process": {
+        "steps": [
+          {
+            "title": "ایده‌تان را مطرح کنید",
+            "description": "قالب، داستان و مرحله فعلی پروژه را با ما در میان بگذارید."
+          },
+          {
+            "title": "برنامه توسعه را مشخص کنیم",
+            "description": "محتوا را بررسی می‌کنیم و درباره دامنه همکاری به توافق می‌رسیم."
+          },
+          {
+            "title": "بسته پروژه را آماده کنیم",
+            "description": "داستان و ابزارهای ارائه را برای گام بعدی توسعه می‌دهیم."
+          }
+        ],
+        "title": "همکاری با CINENTO",
+        "subtitle": "مسیری روشن از نخستین گفت‌وگو تا پروژه‌ای آماده ارائه."
+      },
+      "services": {
+        "items": [
+          {
+            "title": "توسعه داستان و فیلمنامه",
+            "description": "سیننتو خدمات جامع توسعه داستان و فیلمنامه را برای فیلم‌های سینمایی، مجموعه‌های تلویزیونی، مستندها، فیلم‌های کوتاه و تولیدات دیجیتال ارائه می‌دهد. فرایند خلاقانه ما با ترکیب ایده‌پردازی، پژوهش داستانی، طراحی ساختار دراماتیک، شخصیت‌پردازی و نگارش حرفه‌ای فیلمنامه، ایده‌های اولیه را به پروژه‌های تصویری منسجم و تأثیرگذار تبدیل می‌کند.",
+            "fullDescription": "سیننتو با رویکردی خلاقانه و حرفه‌ای، خدمات یکپارچه توسعه داستان و فیلمنامه را با هدف تبدیل ایده‌های اولیه به پروژه‌های سینمایی و تلویزیونی قابل ارائه و تولید فراهم می‌کند.\n\nخدمات ما شامل خلق ایده و مفهوم اصلی، پژوهش داستانی، نگارش لاگ‌لاین و سیناپس، تدوین تریتمنت، طراحی ساختار دراماتیک، شخصیت‌پردازی، توسعه مسیر تحول شخصیت‌ها، دیالوگ‌نویسی، نگارش نسخه‌های فیلمنامه، تحلیل تخصصی و بازنویسی خلاقانه است.\n\nدر حوزه مجموعه‌های تلویزیونی و پلتفرم‌های نمایش آنلاین، توسعه ایده سریال، تهیه کتابچه جامع سریال (Series Bible)، نگارش قسمت آزمایشی، طراحی خلاصه قسمت‌ها، خطوط داستانی فصل‌ها و مسیر بلندمدت شخصیت‌ها را پوشش می‌دهیم.\n\nبرای فیلم‌های سینمایی، کوتاه و مستند نیز فرایند توسعه متناسب با ژانر، مخاطب هدف، ساختار روایت و الزامات تولید طراحی می‌شود.\n\nاقتباس از آثار ادبی، توسعه داستان‌های چندزبانه، آماده‌سازی محتوای خلاقانه برای تولید مشترک بین‌المللی و تدوین اسناد داستانی موردنیاز ارائه پروژه از دیگر حوزه‌های خدماتی ماست.\n\nهدف سیننتو همکاری مؤثر با نویسندگان، کارگردانان و تهیه‌کنندگان برای خلق آثاری با بنیان دراماتیک قدرتمند، اصالت فرهنگی، قابلیت اجرایی و ظرفیت حضور در بازارهای بین‌المللی است.",
+            "shortDescription": "از ایده اولیه تا فیلمنامه آماده تولید؛ توسعه داستان‌های خلاقانه برای سینما، تلویزیون و پلتفرم‌های دیجیتال بین‌المللی."
+          },
+          {
+            "title": "تهیه پیچ‌دک، بسته‌بندی پروژه و جذب سرمایه",
+            "description": "سیننتو به فیلم‌سازان، تهیه‌کنندگان و فعالان صنایع خلاق کمک می‌کند تا ایده‌های خود را به پروژه‌های حرفه‌ای، ساختاریافته و آماده ارائه به سرمایه‌گذاران تبدیل کنند. خدمات ما شامل طراحی پیچ‌دک سینمایی، تدوین پرونده پروژه، تریتمنت، بودجه اولیه تولید، راهبرد تأمین مالی و تهیه اسناد معرفی برای سرمایه‌گذاران، شبکه‌های تلویزیونی، پلتفرم‌های دیجیتال و شرکای تولید مشترک بین‌المللی است.",
+            "fullDescription": "سیننتو خدمات تخصصی آماده‌سازی و بسته‌بندی پروژه‌های سینمایی و رسانه‌ای را با هدف ایجاد ارتباط مؤثر میان خلاقیت هنری، برنامه‌ریزی تولید و فرصت‌های سرمایه‌گذاری ارائه می‌دهد.\n\nاین خدمات شامل طراحی پیچ‌دک سینمایی، تهیه پرونده جامع پروژه، نگارش لاگ‌لاین و سیناپس، تدوین تریتمنت، انتخاب مراجع بصری، تنظیم بیانیه کارگردان و تهیه‌کننده، تحلیل مخاطبان هدف، برآورد اولیه هزینه‌های تولید، طراحی سناریوهای تأمین مالی و آماده‌سازی ارائه‌های حرفه‌ای برای سرمایه‌گذاران است.\n\nما به فیلم‌سازان و تهیه‌کنندگان کمک می‌کنیم ابعاد هنری، اجرایی و تجاری پروژه خود را در قالب مجموعه‌ای منسجم و قابل ارزیابی ارائه دهند؛ مجموعه‌ای که برای مذاکره با شرکت‌های تولید، سرمایه‌گذاران، شبکه‌های پخش، پلتفرم‌های نمایش آنلاین، توزیع‌کنندگان و شرکای بین‌المللی مناسب باشد.\n\nدر پروژه‌های تولید مشترک بین‌المللی، بررسی مدل‌های اولیه مشارکت، سناریوهای تأمین مالی، ملاحظات کشورهای محل تولید، جایگاه‌یابی در بازار و آماده‌سازی جلسات تخصصی از محورهای اصلی فعالیت ماست.\n\nتدوین نقشه راه توسعه پروژه، ارائه ساختار بودجه، بررسی فرضیات مدل درآمدی و تهیه مستندات موردنیاز مذاکرات سرمایه‌گذاری نیز در این حوزه قرار می‌گیرد. پیش‌بینی‌های مالی و مدل‌های مشارکت بر اساس اطلاعات هر پروژه تهیه شده و نیازمند اعتبارسنجی تخصصی هستند.\n\nهدف ما افزایش شفافیت، اعتبار حرفه‌ای و آمادگی پروژه‌ها برای ارزیابی، مذاکره مالی و همکاری بین‌المللی است. تحقق سرمایه‌گذاری یا قرارداد توزیع تضمین نمی‌شود.",
+            "shortDescription": "طراحی پیچ‌دک حرفه‌ای، بسته‌بندی پروژه، بودجه‌بندی و تدوین راهبردهای سرمایه‌گذاری برای سینما و تولیدات بین‌المللی."
+          },
+          {
+            "title": "تولید فیلم، تلویزیون و آثار مستند",
+            "description": "سیننتو خدمات جامع تولید فیلم سینمایی، مجموعه‌های تلویزیونی، مستند و محتوای دیجیتال را از مرحله توسعه اولیه تا آماده‌سازی نسخه نهایی ارائه می‌دهد. رویکرد تولید ما بر تلفیق نگاه هنری، برنامه‌ریزی حرفه‌ای، همکاری خلاقانه و مدیریت کارآمد فرایندهای تولید استوار است.",
+            "fullDescription": "سیننتو مجموعه‌ای یکپارچه از خدمات تولید آثار دیداری و شنیداری را در حوزه فیلم‌های سینمایی، سریال‌های تلویزیونی، فیلم‌های کوتاه، مستندها، مجموعه‌های اینترنتی و پروژه‌های رسانه دیجیتال ارائه می‌دهد.\n\nفرایند تولید شامل توسعه پروژه، برنامه‌ریزی اجرایی، بودجه‌بندی اولیه، زمان‌بندی فیلم‌برداری، بررسی و انتخاب لوکیشن، انتخاب بازیگران، هماهنگی عوامل، طراحی تولید، سازمان‌دهی عملیات فیلم‌برداری و مدیریت فعالیت‌های صحنه است.\n\nدر مرحله تولید، هماهنگی میان کارگردان، تهیه‌کننده، بازیگران، گروه‌های فنی و بخش‌های خلاقانه با هدف حفظ کیفیت هنری و تحقق برنامه اجرایی پروژه مورد توجه قرار می‌گیرد.\n\nدر مرحله پس‌تولید نیز متناسب با محدوده توافق‌شده هر پروژه، خدماتی مانند هماهنگی تدوین، طراحی صدا، اصلاح رنگ، زیرنویس، بومی‌سازی نسخه‌های زبانی، آماده‌سازی محتوای تبلیغاتی و برنامه‌ریزی تحویل نهایی قابل ارائه است.\n\nسیننتو در تولید آثار اختصاصی، پروژه‌های سفارشی و تولیدات مشترک بین‌المللی، بر همکاری چندزبانه، شناخت تفاوت‌های فرهنگی، امکان‌سنجی تولید و نیازهای مخاطبان تمرکز دارد.\n\nهدف ما پیوند روایت سینمایی قدرتمند با مدیریت ساختاریافته تولید است تا پروژه‌های خلاقانه از مرحله ایده و توسعه به آثار تصویری حرفه‌ای تبدیل شوند.",
+            "shortDescription": "خدمات حرفه‌ای تولید فیلم سینمایی، سریال، مستند، فیلم کوتاه و محتوای دیجیتال از توسعه تا نسخه نهایی."
+          }
+        ],
+        "title": "چگونه همراهی می‌کنیم",
+        "subtitle": "CINENTO به فیلمسازان، تهیه‌کنندگان، نویسندگان و سرمایه‌گذاران کمک می‌کند تا ایده‌های خلاقانه خود را به پروژه‌هایی حرفه‌ای و رقابت‌پذیر در بازارهای بین‌المللی تبدیل کنند. از توسعه داستان و فیلمنامه تا تهیه بسته‌های معرفی سرمایه‌گذاری، برنامه‌ریزی تولید و طراحی مشارکت‌های بین‌المللی، ما تخصص سینمایی، ابزارهای هوش مصنوعی و شبکه همکاری‌های جهانی را برای تحقق پروژه‌های خلاقانه به کار می‌گیریم."
+      },
+      "whatWeDo": {
+        "items": [
+          "سیننتو (CINENTO) یک اکوسیستم بین‌المللی در حوزه سینما، رسانه و فناوری است که هنر داستان‌گویی خلاقانه را با نوآوری‌های دیجیتال پیوند می‌دهد.",
+          "ما به توسعه فیلم‌های سینمایی، مجموعه‌های تلویزیونی، آثار مستند و تولیدات مشترک بین‌المللی می‌پردازیم و پروژه‌ها را از مرحله شکل‌گیری ایده تا تولید و توزیع جهانی پشتیبانی می‌کنیم.",
+          "از طریق CINENTO AI، CINENTO WATCH، CINENTO TALENT & ACADEMY و CINENTO SUITE، ابزارهای هوشمند فیلم‌سازی، پلتفرم‌های نمایش دیجیتال، توسعه استعدادها و راهکارهای یکپارچه فناوری را در کنار یکدیگر قرار می‌دهیم.",
+          "مأموریت ما توانمندسازی داستان‌پردازان، ایجاد ارتباط میان صنایع خلاق در سطح بین‌المللی و تبدیل ایده‌های نوآورانه به تولیدات حرفه‌ای و فرصت‌های جهانی است."
+        ],
+        "title": "چه می‌کنیم"
+      },
+      "ecosystem": {
+        "title": "اکوسیستم CINENTO",
+        "subtitle": "توسعه سینمایی، ابزارهای هوش مصنوعی، راهبرد تولید و ارائه جهانی در یک ساختار منسجم به هم می‌رسند."
+      },
+      "platforms": [
+        {
+          "title": "CINENTO Films",
+          "description": "فیلم‌ها و سریال‌های در حال توسعه برای بازارهای داخلی و بین‌المللی."
+        },
+        {
+          "title": "CINENTO AI Studio",
+          "description": "ابزارهای هوش مصنوعی برای فیلمنامه، ارائه پروژه و توسعه حرفه‌ای."
+        },
+        {
+          "title": "CINENTO Watch",
+          "description": "پلتفرمی مستقل برای نمایش آثار منتخب و محتوای سینمایی."
+        },
+        {
+          "title": "CINENTO Budget Engine",
+          "description": "ابزار برنامه‌ریزی و برآورد هزینه تولید بر پایه ساختار فیلمنامه."
+        }
+      ],
+      "whyCinento": {
+        "items": [
+          "تخصص خلاقانه و فنی — تلفیق هنر روایت سینمایی با فناوری‌های پیشرفته دیجیتال",
+          "توسعه جامع پروژه — همراهی از ایده اولیه تا آماده‌سازی حرفه‌ای برای تولید",
+          "نوآوری مبتنی بر هوش مصنوعی — ابزارهای هوشمند فیلمنامه‌نویسی، بودجه‌بندی و مدیریت خلاقانه",
+          "همکاری‌های بین‌المللی — ارتباط میان فیلمسازان، تهیه‌کنندگان و شرکای خلاق در کشورهای مختلف",
+          "پروژه‌های آماده ارائه به سرمایه‌گذار — بسته‌های حرفه‌ای معرفی و برنامه‌ریزی راهبردی تولید",
+          "اکوسیستم یکپارچه CINENTO — پیوند تولید فیلم، هوش مصنوعی، پخش دیجیتال، استعدادها و نرم‌افزار"
+        ],
+        "title": "چرا CINENTO"
+      },
+      "journalSection": {
+        "title": "نگاه‌هایی به توسعه سینما"
+      },
+      "featuredProjects": {
+        "items": [
+          {
+            "id": "project-1",
+            "role": "در حال توسعه",
+            "image": "https://fmvkuvycnbpvqdorgvxy.supabase.co/storage/v1/object/public/site-homepage-media/projects/1f7d5ee2-94df-4f67-9528-6b97c40b59c1.jpg",
+            "title": "عقاب در برف",
+            "status": "تهیه‌کنندگی و توسعه پروژه",
+            "description": "در چشم‌اندازهای سرد و بی‌رحم شرق ترکیه، ارس، برادر کوچک‌تر خانواده، پس از یک تراژدی خشونت‌آمیز خانوادگی و ناپدید شدن مرموز خواهرش، وارد سفری خطرناک برای کشف حقیقت می‌شود. با آشکار شدن رازهای مدفون گذشته، جست‌وجوی او به نبردی بی‌امان میان عدالت، وفاداری و انتقام تبدیل می‌شود."
+          },
+          {
+            "id": "project-2",
+            "role": "در حال توسعه",
+            "image": "https://fmvkuvycnbpvqdorgvxy.supabase.co/storage/v1/object/public/site-homepage-media/projects/abc6e400-da13-4d45-8af0-30256417d694.png",
+            "title": "مهاجران خاموش",
+            "status": "توسعه پروژه و تولید مشترک بین‌المللی",
+            "description": "مهاجران خاموش درامی انسانی و تأثیرگذار درباره داستان‌های ناگفته انسان‌هایی است که ناچار به ترک خانه و سرزمین خود شده‌اند تا در جست‌وجوی امنیت، کرامت انسانی و آینده‌ای بهتر باشند. این اثر از طریق روایت‌های به‌هم‌پیوسته در مسیر مرزها، به آوارگی، هویت، جدایی و تاب‌آوری روح انسان می‌پردازد؛ سفری سینمایی درباره امید، بقا و تعلق در جهانی که مرزها آن را از هم جدا کرده‌اند."
+          },
+          {
+            "id": "project-3",
+            "role": "تکمیل‌شده",
+            "image": "https://fmvkuvycnbpvqdorgvxy.supabase.co/storage/v1/object/public/site-homepage-media/projects/04f1d5a5-c3d4-4865-9f66-665834c07390.png",
+            "title": "کمپ | اردوگاه تاریک",
+            "status": "تولید فیلم و توسعه پروژه بین‌المللی",
+            "description": "کمپ درامی انسانی و تکان‌دهنده درباره زندگی مهاجرانی است که در یک مرکز بازداشت گرفتار شده‌اند. فیلم از خلال روایت‌هایی از بقا، بلاتکلیفی، جدایی و مقاومت، پیامدهای عاطفی و روانی آوارگی و جست‌وجوی آزادی را آشکار می‌سازد؛ روایتی قدرتمند از کرامت انسانی، عدالت و امید."
+          }
+        ],
+        "title": "پروژه‌های منتخب",
+        "subtitle": "نگاهی به آثار سینمایی و سریالی CINENTO."
+      }
+    },
+    "tr": {
+      "hero": {
+        "title": "Fikirden Uluslararası Film Pazarına",
+        "slides": [
+          {
+            "id": "237f502d-5844-407b-b057-99a7863fcbdf",
+            "image": "",
+            "title": "CINENTO",
+            "subtitle": "Fikirlerin filme hazır projelere dönüştüğü yer.",
+            "durationMs": 7000,
+            "primaryCta": "Projeni Başlat",
+            "secondaryCta": "Platformlarım Keşfet"
+          },
+          {
+            "id": "56ad223a-5bdc-42cc-8e04-f290f724839f",
+            "image": "https://fmvkuvycnbpvqdorgvxy.supabase.co/storage/v1/object/public/site-homepage-media/hero/be125b3b-37df-481c-85a0-9ecfa410732b.png",
+            "title": "CINENTO STUDIO",
+            "subtitle": "Hikâyeni geliştir. Yeni filmine yön ver.",
+            "durationMs": 7000,
+            "primaryCta": "Platformlarımızı Keşfet",
+            "secondaryCta": "Projeni Başlat",
+            "primaryCtaHref": "/platforms",
+            "secondaryCtaHref": "#contact"
+          }
+        ],
+        "eyebrow": "CINENTO",
+        "cardTitle": "CINENTO",
+        "primaryCta": "Projeni Başlat",
+        "description": "CINENTO; film, dizi ve medya projelerini fikir aşamasından profesyonel sunuma kadar geliştirir.",
+        "cardSubtitle": "Fikirlerin filme hazır projelere dönüştüğü yer.",
+        "secondaryCta": "Platformu Keşfet",
+        "primaryCtaHref": "#contact",
+        "primaryCtaIcon": "none",
+        "secondaryCtaHref": "/platforms",
+        "secondaryCtaIcon": "none",
+        "primaryCtaVisible": true,
+        "secondaryCtaVisible": true
+      },
+      "brand": "CINENTO",
+      "footer": {
+        "email": "cinento.tv@gmail.com",
+        "rights": "© 2026 CINENTO. Tüm hakları saklıdır.",
+        "social": {
+          "website": "https://cinento.net",
+          "linkedin": "https://linkedin.com/company/cinento",
+          "instagram": "https://instagram.com/cinento"
+        },
+        "location": "Istanbul, Turkey",
+        "brandLine": "Fikirden Uluslararası Film Pazarına",
+        "followTitle": "CINENTO'yu Takip Et",
+        "contactTitle": "Projeni Başlat",
+        "websiteLabel": "Web sitesi",
+        "whatsappText": "",
+        "whatsappNumber": ""
+      },
+      "contact": {
+        "title": "Bir Film veya Dizi Fikriniz Var mı?",
+        "subtitle": "Proje fikrinizi bize gönderin; onu profesyonel ve pazara hazır bir pakete dönüştürmenize yardımcı olalım.",
+        "buttonLabel": "Mesajı hazırla",
+        "whatsappLabel": "WhatsApp ile Yaz",
+        "namePlaceholder": "Adınız",
+        "emailPlaceholder": "E-posta adresiniz",
+        "messagePlaceholder": "Projenizi anlatın..."
+      },
+      "gallery": {
+        "items": [
+          "Film geliştirme",
+          "Sinematik yapım",
+          "Uluslararası sunum"
+        ],
+        "title": "CINENTO Galeri",
+        "subtitle": ""
+      },
+      "journal": [
+        {
+          "title": "Neden Çoğu Film Projesi Prodüksiyondan Önce Başarısız Olur?",
+          "description": "Çoğu film projesi prodüksiyona ulaşamaz; bunun nedeni zayıf fikirler değil, eksik yapı, geliştirme stratejisi ve pazar konumlandırmasıdır."
+        },
+        {
+          "title": "Neden Çoğu Senaryo Filme Dönüşmez?",
+          "description": "Güçlü bir senaryo tek başına yeterli değildir. Profesyonel geliştirme, paketleme ve sektör uyumu olmadan çoğu senaryo fikir olarak kalır."
+        },
+        {
+          "title": "Neden Çoğu Film Fikri Pazarda Başarısız Olur?",
+          "description": "İyi fikirler bile pazara göre tasarlanmadığında başarısız olabilir. İzleyici, konumlandırma ve sunum başarının anahtarıdır."
+        }
+      ],
+      "process": {
+        "steps": [
+          {
+            "title": "Fikrinizi paylaşın",
+            "description": "Projenizin türünü, hikâyesini ve mevcut aşamasını anlatın."
+          },
+          {
+            "title": "Geliştirme planını belirleyin",
+            "description": "Materyali inceleyip çalışma kapsamını birlikte netleştirelim."
+          },
+          {
+            "title": "Proje dosyasını hazırlayın",
+            "description": "Hikâyeyi ve bir sonraki görüşme için sunum materyallerini geliştirelim."
+          }
+        ],
+        "title": "CINENTO ile Çalışın",
+        "subtitle": "İlk görüşmeden sunuma hazır projeye uzanan net bir yol."
+      },
+      "services": {
+        "items": [
+          {
+            "title": "Hikâye ve Senaryo Geliştirme",
+            "description": "CINENTO; uzun metraj filmler, televizyon dizileri, belgeseller, kısa filmler ve dijital yapımlar için kapsamlı hikâye ve senaryo geliştirme hizmetleri sunar. Yaratıcı geliştirme sürecimiz; özgün fikir oluşturma, araştırma, dramatik yapı tasarımı, karakter geliştirme ve profesyonel senaryo yazımını bir araya getirerek fikirleri güçlü görsel anlatılara dönüştürür.",
+            "fullDescription": "CINENTO, özgün fikirleri ulusal ve uluslararası izleyicilere hitap eden profesyonel görsel-işitsel projelere dönüştürmek amacıyla bütünleşik yaratıcı geliştirme hizmetleri sunar.\n\nHizmetlerimiz; konsept oluşturma, hikâye araştırması, logline ve sinopsis yazımı, tretman hazırlama, dramatik yapı geliştirme, karakter yolculukları, diyalog yazımı, senaryo taslağı oluşturma, senaryo analizi ve yaratıcı revizyon çalışmalarını kapsar.\n\nTelevizyon ve dijital platform projelerinde dizi konsepti, dizi dosyası (series bible), pilot bölüm senaryosu, bölüm özetleri, sezon hikâye akışı ve uzun vadeli karakter gelişimi üzerinde çalışıyoruz. Uzun metraj film, belgesel ve kısa film projelerinde ise geliştirme sürecini tür, hedef kitle ve yapım gereksinimlerine göre şekillendiriyoruz.\n\nEdebî eser uyarlamaları, çok dilli hikâye geliştirme, uluslararası ortak yapım hazırlıkları ve proje sunum dosyalarının yaratıcı içerikleri de hizmet alanlarımız arasındadır.\n\nYazarlar, yönetmenler ve yapımcılarla iş birliği içinde; güçlü dramatik temellere, kültürel özgünlüğe, uygulanabilir yapım planlarına ve uluslararası izleyici potansiyeline sahip hikâyeler geliştirmeyi hedefliyoruz.",
+            "shortDescription": "Özgün fikirlerden çekime hazır senaryolara kadar sinema, televizyon ve dijital platformlar için etkileyici hikâyeler geliştiriyoruz."
+          },
+          {
+            "title": "Pitch Deck, Proje Paketleme ve Yatırım",
+            "description": "CINENTO; sinemacılara, yapımcılara ve yaratıcı girişimcilere fikirlerini profesyonel biçimde yapılandırılmış, yatırım görüşmelerine hazır görsel-işitsel projelere dönüştürme konusunda destek verir. Sinematik pitch deck sunumları, proje dosyaları, yaratıcı tretmanlar, ön bütçeler, finansman stratejileri ve yatırımcılar ile uluslararası ortak yapım ortaklarına yönelik sunum materyalleri hazırlarız.",
+            "fullDescription": "CINENTO, yaratıcı hikâye anlatımını yapım planlaması ve yatırım iletişimiyle buluşturan stratejik proje paketleme ve sunum hizmetleri sunar.\n\nHizmetlerimiz; sinematik pitch deck tasarımı, proje dosyası hazırlama, logline, sinopsis, tretman, görsel referanslar, yönetmen ve yapımcı görüşleri, hedef kitle analizi, ön yapım bütçeleri, finansman planları ve yatırımcı sunumlarını kapsar.\n\nYapımcıların ve yaratıcı ekiplerin projelerinin sanatsal, operasyonel ve ticari unsurlarını tutarlı bir dosyada birleştirmelerine yardımcı oluyoruz. Bu dosyalar yatırımcılar, yapım şirketleri, yayıncı kuruluşlar, dijital platformlar, dağıtımcılar ve potansiyel uluslararası ortaklarla yapılacak görüşmelere yönelik hazırlanır.\n\nUluslararası ortak yapım projelerinde ön ortaklık modelleri, finansman senaryoları, yapım ülkeleriyle ilgili değerlendirmeler, pazar konumlandırması ve profesyonel toplantı hazırlıklarına odaklanıyoruz.\n\nAyrıca proje geliştirme yol haritaları, bütçe sunumları, gelir modeli varsayımları ve yatırımcı odaklı belgeler hazırlıyoruz. Finansal öngörüler ve ortaklık modelleri proje verilerine göre değerlendirilir ve gerekli doğrulamalara tabidir.\n\nAmacımız projelerin profesyonel değerlendirme, finansman görüşmeleri ve uluslararası iş birlikleri için daha anlaşılır, güvenilir ve hazırlıklı hâle gelmesini sağlamaktır. Yatırım veya dağıtım sonucu garanti edilmez.",
+            "shortDescription": "Film, televizyon ve uluslararası ortak yapımlar için profesyonel pitch deck, proje dosyası, bütçe ve yatırım sunumları."
+          },
+          {
+            "title": "Film, Televizyon ve Belgesel Yapımı",
+            "description": "CINENTO; sinema filmleri, televizyon yapımları, belgeseller ve dijital içerikler için geliştirme aşamasından nihai teslimata kadar kapsamlı yapım hizmetleri sunar. Yapım yaklaşımımız sanatsal vizyonu, profesyonel planlamayı, yaratıcı iş birliğini ve etkili yapım yönetimini bir araya getirir.",
+            "fullDescription": "CINENTO; uzun metraj filmler, televizyon dizileri, kısa filmler, belgeseller, internet dizileri ve dijital medya projeleri için bütünleşik görsel-işitsel yapım hizmetleri sunar.\n\nYapım sürecimiz; proje geliştirme, yapım planlaması, ön bütçeleme, çekim takvimi hazırlama, mekân araştırması, oyuncu seçimi, ekip koordinasyonu, yapım tasarımı, çekim organizasyonu ve set yönetimini kapsar.\n\nÇekim aşamasında yönetmenler, yapımcılar, oyuncular, teknik ekipler ve yaratıcı departmanlar arasındaki koordinasyona odaklanarak projenin sanatsal ve operasyonel hedeflerini destekliyoruz.\n\nProjenin kararlaştırılan kapsamına göre kurgu koordinasyonu, ses tasarımı, renk düzenleme, altyazı, yerelleştirme, tanıtım materyallerinin hazırlanması ve teslim planlaması gibi post-prodüksiyon süreçlerine de destek sağlıyoruz.\n\nÖzgün yapımlar, sipariş projeleri ve uluslararası ortak yapımlarda çok dilli iş birliğine, kültürel bağlama, yapımın uygulanabilirliğine ve hedef izleyicinin beklentilerine önem veriyoruz.\n\nCINENTO'nun amacı, güçlü sinemasal anlatımı sistemli yapım süreçleriyle birleştirerek yaratıcı projelerin geliştirme aşamasından tamamlanmış görsel-işitsel eserlere dönüşmesine katkı sağlamaktır.",
+            "shortDescription": "Uzun metraj film, dizi, belgesel, kısa film ve dijital içerikler için yaratıcı ve profesyonel yapım hizmetleri."
+          }
+        ],
+        "title": "Nasıl Yardımcı Oluyoruz",
+        "subtitle": "CINENTO, sinemacıların, yapımcıların, senaristlerin ve yatırımcıların yaratıcı fikirlerini uluslararası düzeyde rekabet edebilen projelere dönüştürmelerine yardımcı olur. Hikâye ve senaryo geliştirmeden profesyonel proje sunumlarına, yapım planlamasından uluslararası ortak yapım stratejilerine kadar sinema uzmanlığını, yapay zekâ destekli araçları ve küresel iş birliklerini bir araya getiriyoruz."
+      },
+      "whatWeDo": {
+        "items": [
+          "CINENTO, yaratıcı hikâye anlatımını dijital inovasyonla buluşturan uluslararası bir sinema, medya ve teknoloji ekosistemidir.",
+          "Özgün sinema filmleri, televizyon dizileri, belgeseller ve uluslararası ortak yapımlar geliştiriyor; projeleri fikir aşamasından yapım ve küresel dağıtım süreçlerine kadar destekliyoruz.",
+          "CINENTO AI, CINENTO WATCH, CINENTO TALENT & ACADEMY ve CINENTO SUITE aracılığıyla yapay zekâ destekli film yapım araçlarını, dijital yayıncılığı, yetenek gelişimini ve entegre teknoloji çözümlerini bir araya getiriyoruz.",
+          "Misyonumuz, hikâye anlatıcılarını güçlendirmek, uluslararası yaratıcı endüstriler arasında bağlantılar kurmak ve yenilikçi fikirleri profesyonel yapımlara ve küresel fırsatlara dönüştürmektir."
+        ],
+        "title": "Ne Yapıyoruz"
+      },
+      "ecosystem": {
+        "title": "CINENTO Ekosistemi",
+        "subtitle": "CINENTO yalnızca bir yapım şirketi değil; film geliştirme, AI araçları, prodüksiyon stratejisi ve küresel sunumu tek sistemde birleştiren bütünleşik bir ekosistemdir."
+      },
+      "platforms": [
+        {
+          "title": "CINENTO Films",
+          "description": "Yerel ve uluslararası pazarlar için geliştirilen özgün filmler, diziler ve ortak yapımlar."
+        },
+        {
+          "title": "CINENTO AI Studio",
+          "description": "Senaryo yazımı, pitch deck hazırlığı ve profesyonel proje geliştirme için AI destekli araçlar."
+        },
+        {
+          "title": "CINENTO Watch",
+          "description": "Projeleri, ön gösterimleri ve gelecekteki sinematik yayınları sunmak için kürate edilmiş bir platform."
+        },
+        {
+          "title": "CINENTO Budget Engine",
+          "description": "Senaryo yapısını detaylı prodüksiyon bütçesine dönüştüren, planlama ve yatırımcı sunumu için tasarlanmış akıllı bütçeleme sistemi."
+        }
+      ],
+      "whyCinento": {
+        "items": [
+          "Yaratıcı ve Teknik Uzmanlık — Sinematik hikâye anlatımını ileri dijital teknolojilerle birleştiriyoruz",
+          "Uçtan Uca Proje Geliştirme — Özgün fikirden yapım aşamasına hazır sunuma kadar destek",
+          "Yapay Zekâ Destekli Yenilik — Senaryo, bütçeleme ve yaratıcı yapım süreçleri için akıllı araçlar",
+          "Uluslararası İş Birliği — Sinemacıları, yapımcıları ve yaratıcı ortakları sınırların ötesinde buluşturuyoruz",
+          "Yatırımcıya Hazır Projeler — Profesyonel sunum dosyaları ve stratejik yapım planlaması",
+          "Entegre CINENTO Ekosistemi — Sinema, yapay zekâ, dijital yayıncılık, yetenek ve yazılım çözümleri"
+        ],
+        "title": "Neden CINENTO"
+      },
+      "journalSection": {
+        "title": "Film Geliştirme Üzerine İçgörüler"
+      },
+      "featuredProjects": {
+        "items": [
+          {
+            "id": "project-1",
+            "role": "Geliştirme Aşamasında",
+            "image": "https://fmvkuvycnbpvqdorgvxy.supabase.co/storage/v1/object/public/site-homepage-media/projects/1f7d5ee2-94df-4f67-9528-6b97c40b59c1.jpg",
+            "title": "Kartal Karda",
+            "status": "Yapımcılık ve Proje Geliştirme",
+            "description": "Doğu Türkiye'nin zorlu ve soğuk coğrafyasında, ailesini sarsan şiddet dolu bir trajedi ve kız kardeşinin gizemli kayboluşunun ardından ailenin küçük oğlu Aras, gerçeği ortaya çıkarmak için tehlikeli bir yolculuğa çıkar. Geçmişin gömülü sırları açığa çıktıkça bu arayış, adalet, sadakat ve intikam arasında amansız bir mücadeleye dönüşür."
+          },
+          {
+            "id": "project-2",
+            "role": "Geliştirme Aşamasında",
+            "image": "https://fmvkuvycnbpvqdorgvxy.supabase.co/storage/v1/object/public/site-homepage-media/projects/abc6e400-da13-4d45-8af0-30256417d694.png",
+            "title": "Sessiz Göçmenler",
+            "status": "Proje Geliştirme ve Uluslararası Ortak Yapım",
+            "description": "Sessiz Göçmenler, güvenlik, insan onuru ve daha iyi bir gelecek arayışıyla yurtlarını terk etmek zorunda kalan insanların anlatılmamış hikâyelerini konu alan etkileyici bir insanlık dramıdır. Sınırları aşan ve birbirine bağlanan yaşam öyküleri aracılığıyla göç, kimlik, ayrılık ve insan ruhunun direncini ele alan film; sınırlarla bölünmüş bir dünyada umut, hayatta kalma ve aidiyet üzerine sinemasal bir yolculuk sunar."
+          },
+          {
+            "id": "project-3",
+            "role": "Tamamlandı",
+            "image": "https://fmvkuvycnbpvqdorgvxy.supabase.co/storage/v1/object/public/site-homepage-media/projects/04f1d5a5-c3d4-4865-9f66-665834c07390.png",
+            "title": "Kamp | Karanlık Kamp",
+            "status": "Film Yapımı ve Uluslararası Proje Geliştirme",
+            "description": "Kamp, bir geri gönderme merkezinde mahsur kalan göçmenlerin yaşamlarını konu alan çarpıcı bir insanlık dramıdır. Hayatta kalma, belirsizlik, ayrılık ve direniş hikâyeleri üzerinden film, yerinden edilmenin ve özgürlük arayışının duygusal ve psikolojik etkilerini gözler önüne serer. İnsan onuru, adalet ve umut üzerine güçlü bir sinema anlatısı sunar."
+          }
+        ],
+        "title": "Seçili Projeler",
+        "subtitle": "CINENTO'nun film ve dizi çalışmalarından seçmeler."
+      }
+    },
+    "theme": {
+      "accent": "#D4AF37",
+      "surface": "#1B2630",
+      "background": "#111820"
+    },
+    "heroSlider": {
+      "autoplay": true,
+      "intervalMs": 7000,
+      "transition": "fade",
+      "transitionMs": 650
+    },
+    "navigation": {
+      "items": [
+        {
+          "id": "home",
+          "href": "#home",
+          "icon": "home",
+          "labels": {
+            "ar": "الرئيسية",
+            "en": "Home",
+            "fa": "خانه",
+            "tr": "Ana Sayfa"
+          },
+          "enabled": true
+        },
+        {
+          "id": "about",
+          "href": "#about",
+          "icon": "about",
+          "labels": {
+            "ar": "من نحن",
+            "en": "About",
+            "fa": "درباره ما",
+            "tr": "Hakkımızda"
+          },
+          "enabled": true
+        },
+        {
+          "id": "gallery",
+          "href": "#gallery",
+          "icon": "gallery",
+          "labels": {
+            "ar": "المعرض",
+            "en": "Gallery",
+            "fa": "گالری",
+            "tr": "Galeri"
+          },
+          "enabled": true
+        },
+        {
+          "id": "journal",
+          "href": "#journal",
+          "icon": "journal",
+          "labels": {
+            "ar": "المقالات",
+            "en": "Journal",
+            "fa": "مجله",
+            "tr": "Günlük"
+          },
+          "enabled": true
+        },
+        {
+          "id": "contact",
+          "href": "#contact",
+          "icon": "contact",
+          "labels": {
+            "ar": "تواصل معنا",
+            "en": "Contact",
+            "fa": "تماس",
+            "tr": "İletişim"
+          },
+          "enabled": true
+        },
+        {
+          "id": "platforms",
+          "href": "/platforms",
+          "icon": "platforms",
+          "labels": {
+            "ar": "المنتجات والمنصات",
+            "en": "Products & Platforms",
+            "fa": "محصولات و پلتفرم‌ها",
+            "tr": "Ürünler ve Platformlar"
+          },
+          "enabled": true
+        }
+      ],
+      "menuIcon": "menu"
+    },
+    "footerShared": {
+      "email": "mr.cint19@gmail.com",
+      "phone": "",
+      "country": "TURKEY",
+      "enabled": true,
+      "visible": {
+        "email": true,
+        "phone": true,
+        "website": true,
+        "linkedin": true,
+        "whatsapp": false,
+        "instagram": true
+      },
+      "website": "https://cinento.net",
+      "linkedin": "",
+      "whatsapp": "",
+      "brandName": "CINENTO",
+      "instagram": "https://instagram.com/cinento.turkey",
+      "guideLinks": [],
+      "legalOwner": "CINENTO FILM YAPIM LTD. STI",
+      "linksTitle": {
+        "ar": "",
+        "en": "",
+        "fa": "",
+        "tr": ""
+      },
+      "officialAddress": "Istanbul, Turkey kadekoy."
+    }
+  },
+  "media": {
+    "success": true,
+    "images": {
+      "hero": [
+        "https://fmvkuvycnbpvqdorgvxy.supabase.co/storage/v1/object/public/site-homepage-media/hero/be125b3b-37df-481c-85a0-9ecfa410732b.png",
+        "/images/hero/1777497323385-whatsapp-image-2026-03-13-at-2.52.44-pm-1.jpeg",
+        "/images/hero/1777547550890-cinento-app-icon-design.png"
+      ],
+      "gallery": [
+        "https://fmvkuvycnbpvqdorgvxy.supabase.co/storage/v1/object/public/site-homepage-media/gallery/0e97088a-be8c-4554-88bf-f005bcbe6bdd.png",
+        "https://fmvkuvycnbpvqdorgvxy.supabase.co/storage/v1/object/public/site-homepage-media/gallery/d9901e34-4dc1-4e1f-b41b-230764f0e489.png",
+        "/images/gallery/gallery-1.JPG",
+        "/images/gallery/gallery-2.jpg",
+        "/images/gallery/gallery-4.jpg"
+      ],
+      "projects": [
+        "https://fmvkuvycnbpvqdorgvxy.supabase.co/storage/v1/object/public/site-homepage-media/projects/9f50289d-ef47-48cc-a7ba-977b7f0a730e.png",
+        "https://fmvkuvycnbpvqdorgvxy.supabase.co/storage/v1/object/public/site-homepage-media/projects/04f1d5a5-c3d4-4865-9f66-665834c07390.png",
+        "https://fmvkuvycnbpvqdorgvxy.supabase.co/storage/v1/object/public/site-homepage-media/projects/abc6e400-da13-4d45-8af0-30256417d694.png",
+        "https://fmvkuvycnbpvqdorgvxy.supabase.co/storage/v1/object/public/site-homepage-media/projects/1f7d5ee2-94df-4f67-9528-6b97c40b59c1.jpg",
+        "/images/projects/project-1.jpg",
+        "/images/projects/project-2.jpg",
+        "/images/projects/project-3.jpg"
+      ]
+    },
+    "active": {
+      "hero": "/images/hero/1777497323385-whatsapp-image-2026-03-13-at-2.52.44-pm-1.jpeg",
+      "gallery": "/images/gallery/gallery-2.jpg",
+      "projects": "/images/projects/project-1.jpg"
+    }
+  },
+  "catalog": {
+    "programs": [
+      {
+        "id": "ai",
+        "name": "CINENTO AI",
+        "mark": "AI",
+        "category": "intelligence",
+        "status": null,
+        "copy": {
+          "en": {
+            "scope": [
+              "Film ideas and project outlines",
+              "Marketing content",
+              "Letters and reports",
+              "Document summaries"
+            ],
+            "service": "AI experience design",
+            "audience": "Creators, professionals and teams",
+            "features": [
+              "Develop film and series ideas",
+              "Draft and refine creative content",
+              "Prepare marketing and promotional copy",
+              "Support professional writing",
+              "Analyze and summarize documents"
+            ],
+            "description": "An AI assistant workspace designed for film ideas, content, marketing, professional writing and document analysis. Access requires an account."
+          },
+          "fa": {
+            "scope": [
+              "ایده فیلم و طرح پروژه",
+              "محتوای بازاریابی",
+              "نامه‌ها و گزارش‌ها",
+              "خلاصه اسناد"
+            ],
+            "service": "طراحی تجربه هوش مصنوعی",
+            "audience": "تولیدکنندگان محتوا، متخصصان و تیم‌ها",
+            "description": "CINENTO AI فضایی هوشمند برای تبدیل ایده به محتوای حرفه‌ای است. از پرورش ایده‌های فیلم و تولید محتوا تا نگارش متن‌های کاری، برنامه‌ریزی بازاریابی و تحلیل اسناد، این دستیار به شما کمک می‌کند سریع‌تر فکر کنید، دقیق‌تر بنویسید و پروژه‌های خود را پیش ببرید. استفاده از آن با حساب کاربری امکان‌پذیر است."
+          },
+          "tr": {
+            "scope": [
+              "Film fikirleri ve proje taslakları",
+              "Pazarlama içeriği",
+              "Yazışmalar ve raporlar",
+              "Belge özetleri"
+            ],
+            "service": "Yapay zekâ deneyimi tasarımı",
+            "audience": "Yaratıcılar, profesyoneller ve ekipler",
+            "description": "Film fikirleri, içerik, pazarlama, profesyonel yazım ve belge analizi için tasarlanan yapay zekâ asistanı çalışma alanı. Erişim için hesap gerekir."
+          }
+        },
+        "access_url": "https://ai.cinento.net",
+        "icon_url": "https://fmvkuvycnbpvqdorgvxy.supabase.co/storage/v1/object/public/site-program-media/ai/icon-96e13221-c0f9-49b0-8d46-c06b889afe0d.png",
+        "logo_url": "https://fmvkuvycnbpvqdorgvxy.supabase.co/storage/v1/object/public/site-program-media/ai/logo-19562e5f-d8ba-4e6b-87c7-c40e2bb67cce.png",
+        "cover_url": "https://fmvkuvycnbpvqdorgvxy.supabase.co/storage/v1/object/public/site-program-media/ai/cover-7a89e6b5-d114-435c-bc02-21c954075a86.png",
+        "published": true,
+        "sort_order": 0
+      },
+      {
+        "id": "watch",
+        "name": "CINENTO WATCH",
+        "mark": "W",
+        "category": "media",
+        "status": null,
+        "copy": {
+          "en": {
+            "scope": [
+              "Selected title catalog",
+              "Title information",
+              "Video playback"
+            ],
+            "service": "Film and media strategy",
+            "audience": "Audiences, filmmakers and media partners",
+            "description": "CINENTO’s independent cinematic platform for discovering and watching selected titles. An early release with a limited catalog, evolving for audiences, filmmakers and media partners."
+          },
+          "fa": {
+            "scope": [
+              "کشف فیلم و محتوای تصویری",
+              "تماشای آنلاین",
+              "معرفی آثار و فیلم‌سازان"
+            ],
+            "service": "پلتفرم کشف و تماشای فیلم",
+            "audience": "علاقه‌مندان سینما، فیلم‌سازان و فعالان رسانه",
+            "description": "CINENTO WATCH پلتفرم سینمایی در حال توسعهٔ سیننتو برای کشف و تماشای فیلم و محتوای تصویری است. این فضا با هدف پیوند دادن مخاطبان، فیلم‌سازان و آثار مستقل طراحی شده و امکانات آن به‌تدریج تکمیل می‌شود."
+          },
+          "tr": {
+            "scope": [
+              "Seçili yapım kataloğu",
+              "Yapım bilgileri",
+              "Video oynatma"
+            ],
+            "service": "Sinema ve medya stratejisi",
+            "audience": "İzleyiciler, sinemacılar ve medya ortakları",
+            "description": "Seçili yapımları keşfetmek ve izlemek için CINENTO’nun bağımsız sinema platformu. İzleyiciler, sinemacılar ve medya ortakları için geliştirilen, sınırlı kataloglu ilk sürüm."
+          }
+        },
+        "access_url": "https://watch.cinento.net",
+        "icon_url": "https://fmvkuvycnbpvqdorgvxy.supabase.co/storage/v1/object/public/site-program-media/watch/icon-804ab993-c70b-43af-b153-20ad13bca73c.png",
+        "logo_url": "https://fmvkuvycnbpvqdorgvxy.supabase.co/storage/v1/object/public/site-program-media/watch/logo-b1b089f0-2cf0-47ca-9688-f2d6a0a932b6.png",
+        "cover_url": "https://fmvkuvycnbpvqdorgvxy.supabase.co/storage/v1/object/public/site-program-media/watch/cover-0c8c14d6-05d3-4500-8d0a-30aa283ad5cd.png",
+        "published": true,
+        "sort_order": 1
+      },
+      {
+        "id": "enterprise",
+        "name": "CINENTO Suite Dashboard",
+        "mark": "SUITE",
+        "category": "business",
+        "status": null,
+        "copy": {
+          "en": {
+            "scope": [
+              "Application registration form",
+              "Frontend, backend, executable and port settings",
+              "Setup status and active flags",
+              "Launch, Edit and Delete controls"
+            ],
+            "service": "Software workspace organization",
+            "audience": "CINENTO administrators and development teams",
+            "description": "A local dashboard designed to organize CINENTO software tools and their launch settings. Its Apps Manager brings application records, addresses and setup status into one workspace."
+          },
+          "fa": {
+            "scope": [
+              "فرم ثبت مشخصات برنامه‌ها",
+              "تنظیمات فرانت‌اند، بک‌اند، فایل اجرایی و پورت",
+              "وضعیت راه‌اندازی و نشان فعال‌بودن",
+              "کنترل‌های Launch، Edit و Delete"
+            ],
+            "service": "سامان‌دهی محیط ابزارهای نرم‌افزاری",
+            "audience": "مدیران و تیم توسعه CINENTO",
+            "description": "داشبورد محلی برای سامان‌دهی ابزارهای نرم‌افزاری CINENTO و تنظیمات اجرای آن‌ها. بخش Apps Manager، مشخصات برنامه‌ها، آدرس‌ها و وضعیت راه‌اندازی را در یک محیط نمایش می‌دهد."
+          },
+          "tr": {
+            "scope": [
+              "Uygulama kayıt formu",
+              "Ön yüz, arka uç, çalıştırılabilir dosya ve port ayarları",
+              "Kurulum durumu ve etkinlik işaretleri",
+              "Launch, Edit ve Delete kontrolleri"
+            ],
+            "service": "Yazılım çalışma alanının düzenlenmesi",
+            "audience": "CINENTO yöneticileri ve geliştirme ekipleri",
+            "description": "CINENTO yazılım araçlarını ve başlatma ayarlarını düzenlemek için tasarlanan yerel panel. Apps Manager, uygulama kayıtlarını, adresleri ve kurulum durumlarını tek çalışma alanında sunar."
+          }
+        },
+        "access_url": null,
+        "icon_url": "https://www.cinento.net/images/programs/enterprise-icon.svg",
+        "logo_url": "https://www.cinento.net/images/programs/enterprise-logo.svg",
+        "cover_url": "https://www.cinento.net/images/programs/enterprise-cover.svg",
+        "published": true,
+        "sort_order": 2
+      },
+      {
+        "id": "autocall",
+        "name": "CINENTO AutoCall",
+        "mark": "AC",
+        "category": "connectivity",
+        "status": null,
+        "copy": {
+          "en": {
+            "scope": [
+              "Call planning",
+              "Contact organization",
+              "Campaign workflows"
+            ],
+            "service": "Communication workflow design",
+            "audience": "Outreach and customer communication teams",
+            "description": "A product story exploring coordinated calling workflows. Calling methods, regional support and automation require separate validation."
+          },
+          "fa": {
+            "scope": [
+              "برنامه‌ریزی تماس",
+              "سازمان‌دهی مخاطبان",
+              "فرایند کمپین"
+            ],
+            "service": "طراحی فرایند ارتباطات",
+            "audience": "تیم‌های ارتباط با مشتری و توسعه بازار",
+            "description": "روایتی پیشنهادی برای مدیریت فرایند تماس؛ روش تماس، پشتیبانی منطقه‌ای و خودکارسازی نیازمند بررسی مستقل است."
+          },
+          "tr": {
+            "scope": [
+              "Arama planlaması",
+              "Kişi düzeni",
+              "Kampanya akışları"
+            ],
+            "service": "İletişim akışı tasarımı",
+            "audience": "Müşteri iletişimi ve erişim ekipleri",
+            "description": "Koordineli arama akışlarını ele alan ürün hikâyesi. Arama yöntemleri, bölgesel destek ve otomasyon ayrıca doğrulanmalıdır."
+          }
+        },
+        "access_url": null,
+        "icon_url": "https://www.cinento.net/images/programs/autocall-icon.svg",
+        "logo_url": "https://www.cinento.net/images/programs/autocall-logo.svg",
+        "cover_url": "https://www.cinento.net/images/programs/autocall-cover.svg",
+        "published": true,
+        "sort_order": 3
+      },
+      {
+        "id": "crm",
+        "name": "CINENTO CRM",
+        "mark": "CRM",
+        "category": "business",
+        "status": null,
+        "copy": {
+          "en": {
+            "scope": [
+              "Relationship management",
+              "Inquiry follow-up",
+              "Partnership workflows"
+            ],
+            "service": "Customer journey design",
+            "audience": "Sales, partnerships and client service teams",
+            "description": "A proposed customer relationship profile. The scope of a standalone product will be distinguished from the website’s internal CRM."
+          },
+          "fa": {
+            "scope": [
+              "مدیریت ارتباطات",
+              "پیگیری درخواست‌ها",
+              "فرایند همکاری"
+            ],
+            "service": "طراحی مسیر مشتری",
+            "audience": "تیم‌های فروش، مشارکت و خدمات مشتری",
+            "description": "معرفی پیشنهادی مدیریت ارتباط با مشتری؛ محدوده محصول مستقل باید از CRM داخلی سایت تفکیک و تأیید شود."
+          },
+          "tr": {
+            "scope": [
+              "İlişki yönetimi",
+              "Talep takibi",
+              "İş ortaklığı akışları"
+            ],
+            "service": "Müşteri yolculuğu tasarımı",
+            "audience": "Satış, iş ortaklığı ve müşteri hizmetleri ekipleri",
+            "description": "Müşteri ilişkileri için önerilen ürün profili. Bağımsız ürünün kapsamı, sitenin iç CRM sisteminden ayrı tanımlanacak."
+          }
+        },
+        "access_url": null,
+        "icon_url": "https://www.cinento.net/images/programs/crm-icon.svg",
+        "logo_url": "https://www.cinento.net/images/programs/crm-logo.svg",
+        "cover_url": "https://www.cinento.net/images/programs/crm-cover.svg",
+        "published": true,
+        "sort_order": 4
+      },
+      {
+        "id": "vpn",
+        "name": "CINENTO VPN",
+        "mark": "VPN",
+        "category": "connectivity",
+        "status": null,
+        "copy": {
+          "en": {
+            "scope": [
+              "Connection lifecycle",
+              "Node organization",
+              "Service access model"
+            ],
+            "service": "Connectivity experience design",
+            "audience": "Audience to be defined after technical review",
+            "description": "A profile reserved for CINENTO’s connectivity project. Network operation, service availability and security claims remain under review."
+          },
+          "fa": {
+            "scope": [
+              "چرخه اتصال",
+              "سازمان‌دهی گره‌ها",
+              "مدل دسترسی به سرویس"
+            ],
+            "service": "طراحی تجربه ارتباطی",
+            "audience": "پس از بررسی فنی تعیین می‌شود",
+            "description": "معرفی پروژه ارتباطی CINENTO؛ عملکرد شبکه، دسترسی به سرویس و ادعاهای امنیتی همچنان نیازمند بررسی هستند."
+          },
+          "tr": {
+            "scope": [
+              "Bağlantı yaşam döngüsü",
+              "Düğüm düzeni",
+              "Hizmete erişim modeli"
+            ],
+            "service": "Bağlantı deneyimi tasarımı",
+            "audience": "Teknik inceleme sonrası belirlenecek",
+            "description": "CINENTO bağlantı projesi için ayrılan profil. Ağın çalışması, hizmet erişimi ve güvenlik iddiaları inceleme bekliyor."
+          }
+        },
+        "access_url": null,
+        "icon_url": "https://www.cinento.net/images/programs/vpn-icon.svg",
+        "logo_url": "https://www.cinento.net/images/programs/vpn-logo.svg",
+        "cover_url": "https://www.cinento.net/images/programs/vpn-cover.svg",
+        "published": true,
+        "sort_order": 5
+      },
+      {
+        "id": "ai-studio-desktop",
+        "name": "CINENTO AI Studio Desktop",
+        "mark": "STUDIO",
+        "category": "media",
+        "status": "desktop",
+        "copy": {
+          "en": {
+            "scope": [
+              "Story and screenplay development",
+              "Character and series planning",
+              "Presentation and export tools"
+            ],
+            "service": "Creative development workflow",
+            "audience": "Writers, producers and development teams",
+            "description": "A desktop workspace for developing film and series ideas, screenplays, characters and pitch materials."
+          },
+          "fa": {
+            "scope": [
+              "توسعه داستان و فیلمنامه",
+              "طراحی شخصیت و سریال",
+              "ابزارهای ارائه و خروجی"
+            ],
+            "service": "فرایند توسعه خلاق",
+            "audience": "نویسندگان، تهیه‌کنندگان و تیم‌های توسعه",
+            "description": "محیط دسکتاپ برای توسعه ایده فیلم و سریال، فیلمنامه، شخصیت‌ها و مدارک ارائه پروژه."
+          },
+          "tr": {
+            "scope": [
+              "Hikâye ve senaryo geliştirme",
+              "Karakter ve dizi planlama",
+              "Sunum ve dışa aktarma araçları"
+            ],
+            "service": "Yaratıcı geliştirme süreci",
+            "audience": "Yazarlar, yapımcılar ve geliştirme ekipleri",
+            "description": "Film ve dizi fikirleri, senaryolar, karakterler ve sunum materyalleri geliştirmek için masaüstü çalışma alanı."
+          }
+        },
+        "access_url": null,
+        "icon_url": "https://www.cinento.net/images/programs/ai-studio-desktop-icon.svg",
+        "logo_url": "https://www.cinento.net/images/programs/ai-studio-desktop-logo.svg",
+        "cover_url": "https://www.cinento.net/images/programs/ai-studio-desktop-cover.svg",
+        "published": true,
+        "sort_order": 6
+      },
+      {
+        "id": "ai-studio-web",
+        "name": "CINENTO AI Studio Web",
+        "mark": "WEB",
+        "category": "media",
+        "status": "development",
+        "copy": {
+          "en": {
+            "scope": [
+              "Project development",
+              "Budget preparation",
+              "Producer and investor materials"
+            ],
+            "service": "Production development tools",
+            "audience": "Film project teams",
+            "description": "A web workspace for film development and production planning, including budget and presentation workflows."
+          },
+          "fa": {
+            "scope": [
+              "توسعه پروژه",
+              "تهیه بودجه",
+              "مستندات تهیه‌کننده و سرمایه‌گذار"
+            ],
+            "service": "ابزارهای توسعه تولید",
+            "audience": "تیم‌های پروژه‌های سینمایی",
+            "description": "محیط تحت وب توسعه فیلم و برنامه‌ریزی تولید با فرایندهای بودجه و ارائه پروژه."
+          },
+          "tr": {
+            "scope": [
+              "Proje geliştirme",
+              "Bütçe hazırlama",
+              "Yapımcı ve yatırımcı materyalleri"
+            ],
+            "service": "Yapım geliştirme araçları",
+            "audience": "Film proje ekipleri",
+            "description": "Bütçe ve sunum süreçleri de içeren, film geliştirme ve yapım planlamasına yönelik web çalışma alanı."
+          }
+        },
+        "access_url": null,
+        "icon_url": "https://www.cinento.net/images/programs/ai-studio-web-icon.svg",
+        "logo_url": "https://www.cinento.net/images/programs/ai-studio-web-logo.svg",
+        "cover_url": "https://www.cinento.net/images/programs/ai-studio-web-cover.svg",
+        "published": true,
+        "sort_order": 7
+      },
+      {
+        "id": "budget-studio",
+        "name": "CINENTO Budget Studio",
+        "mark": "BUDGET",
+        "category": "business",
+        "status": "desktop",
+        "copy": {
+          "en": {
+            "scope": [
+              "Film budget planning",
+              "Producer and investor views",
+              "Budget reports"
+            ],
+            "service": "Film finance planning",
+            "audience": "Producers and production managers",
+            "description": "A budgeting workspace for film projects and financial presentation materials."
+          },
+          "fa": {
+            "scope": [
+              "برنامه‌ریزی بودجه فیلم",
+              "نمای تهیه‌کننده و سرمایه‌گذار",
+              "گزارش‌های بودجه"
+            ],
+            "service": "برنامه‌ریزی مالی فیلم",
+            "audience": "تهیه‌کنندگان و مدیران تولید",
+            "description": "محیط بودجه‌بندی پروژه‌های سینمایی و تهیه مدارک مالی ارائه پروژه."
+          },
+          "tr": {
+            "scope": [
+              "Film bütçe planlaması",
+              "Yapımcı ve yatırımcı görünümleri",
+              "Bütçe raporları"
+            ],
+            "service": "Film finansmanı planlaması",
+            "audience": "Yapımcılar ve yapım yöneticileri",
+            "description": "Film projeleri ve mali sunum materyalleri için bütçeleme çalışma alanı."
+          }
+        },
+        "access_url": null,
+        "icon_url": "https://www.cinento.net/images/programs/budget-studio-icon.svg",
+        "logo_url": "https://www.cinento.net/images/programs/budget-studio-logo.svg",
+        "cover_url": "https://www.cinento.net/images/programs/budget-studio-cover.svg",
+        "published": true,
+        "sort_order": 8
+      },
+      {
+        "id": "enterprise-os",
+        "name": "CINENTO Enterprise OS",
+        "mark": "OS",
+        "category": "business",
+        "status": "development",
+        "copy": {
+          "en": {
+            "scope": [
+              "Module and menu registry",
+              "Roles and permissions",
+              "Operational workspaces"
+            ],
+            "service": "Enterprise operations",
+            "audience": "CINENTO teams and administrators",
+            "description": "A modular management system for CINENTO's internal workspaces and operational processes."
+          },
+          "fa": {
+            "scope": [
+              "ثبت ماژول و منو",
+              "نقش‌ها و دسترسی‌ها",
+              "محیط‌های عملیاتی"
+            ],
+            "service": "عملیات سازمانی",
+            "audience": "تیم‌ها و مدیران CINENTO",
+            "description": "سامانه مدیریت ماژولار برای محیط‌های کاری داخلی و فرایندهای عملیاتی CINENTO."
+          },
+          "tr": {
+            "scope": [
+              "Modül ve menü kayıtları",
+              "Roller ve izinler",
+              "Operasyonel çalışma alanları"
+            ],
+            "service": "Kurumsal operasyonlar",
+            "audience": "CINENTO ekipleri ve yöneticileri",
+            "description": "CINENTO'nun iç çalışma alanları ve operasyonel süreçleri için modüler yönetim sistemi."
+          }
+        },
+        "access_url": null,
+        "icon_url": "https://www.cinento.net/images/programs/enterprise-os-icon.svg",
+        "logo_url": "https://www.cinento.net/images/programs/enterprise-os-logo.svg",
+        "cover_url": "https://www.cinento.net/images/programs/enterprise-os-cover.svg",
+        "published": true,
+        "sort_order": 9
+      },
+      {
+        "id": "app-center",
+        "name": "CINENTO App Center PRO",
+        "mark": "APPS",
+        "category": "business",
+        "status": "desktop",
+        "copy": {
+          "en": {
+            "scope": [
+              "Application catalog",
+              "Local launch settings",
+              "Categories and management"
+            ],
+            "service": "Software workspace organization",
+            "audience": "CINENTO operators and developers",
+            "description": "A local launcher that organizes CINENTO desktop and web applications in one workspace."
+          },
+          "fa": {
+            "scope": [
+              "فهرست برنامه‌ها",
+              "تنظیمات اجرای محلی",
+              "دسته‌بندی و مدیریت"
+            ],
+            "service": "سامان‌دهی محیط نرم‌افزار",
+            "audience": "اپراتورها و توسعه‌دهندگان CINENTO",
+            "description": "راه‌انداز محلی برای سامان‌دهی برنامه‌های دسکتاپ و وب CINENTO در یک محیط."
+          },
+          "tr": {
+            "scope": [
+              "Uygulama kataloğu",
+              "Yerel başlatma ayarları",
+              "Kategoriler ve yönetim"
+            ],
+            "service": "Yazılım çalışma alanı düzeni",
+            "audience": "CINENTO operatörleri ve geliştiricileri",
+            "description": "CINENTO masaüstü ve web uygulamalarını tek çalışma alanında düzenleyen yerel başlatıcı."
+          }
+        },
+        "access_url": null,
+        "icon_url": "https://www.cinento.net/images/programs/app-center-icon.svg",
+        "logo_url": "https://www.cinento.net/images/programs/app-center-logo.svg",
+        "cover_url": "https://www.cinento.net/images/programs/app-center-cover.svg",
+        "published": true,
+        "sort_order": 10
+      },
+      {
+        "id": "cv-kart",
+        "name": "CINENTO CV Kart",
+        "mark": "CV",
+        "category": "business",
+        "status": "development",
+        "copy": {
+          "en": {
+            "scope": [
+              "CV editing",
+              "Profile presentation",
+              "QR sharing"
+            ],
+            "service": "Professional profile design",
+            "audience": "Professionals and talent",
+            "description": "A profile and CV presentation product with a public page and QR sharing workflow."
+          },
+          "fa": {
+            "scope": [
+              "ویرایش رزومه",
+              "نمایش پروفایل",
+              "اشتراک‌گذاری QR"
+            ],
+            "service": "طراحی پروفایل حرفه‌ای",
+            "audience": "متخصصان و استعدادها",
+            "description": "محصول ارائه رزومه و پروفایل با صفحه عمومی و امکان اشتراک‌گذاری از راه QR."
+          },
+          "tr": {
+            "scope": [
+              "Özgeçmiş düzenleme",
+              "Profil sunumu",
+              "QR paylaşımı"
+            ],
+            "service": "Profesyonel profil tasarımı",
+            "audience": "Profesyoneller ve yetenekler",
+            "description": "Açık profil sayfası ve QR paylaşımı içeren özgeçmiş sunum ürünü."
+          }
+        },
+        "access_url": null,
+        "icon_url": "https://www.cinento.net/images/programs/cv-kart-icon.svg",
+        "logo_url": "https://www.cinento.net/images/programs/cv-kart-logo.svg",
+        "cover_url": "https://www.cinento.net/images/programs/cv-kart-cover.svg",
+        "published": true,
+        "sort_order": 11
+      },
+      {
+        "id": "outreach-crm",
+        "name": "CINENTO Outreach CRM",
+        "mark": "OUTREACH",
+        "category": "business",
+        "status": "desktop",
+        "copy": {
+          "en": {
+            "scope": [
+              "Lead organization",
+              "Contact records",
+              "Follow-up workflow"
+            ],
+            "service": "Business outreach",
+            "audience": "Partnership and business development teams",
+            "description": "A local outreach workspace for organizing contacts, leads and follow-up activity."
+          },
+          "fa": {
+            "scope": [
+              "سامان‌دهی سرنخ‌ها",
+              "ثبت مخاطبان",
+              "فرایند پیگیری"
+            ],
+            "service": "ارتباطات توسعه بازار",
+            "audience": "تیم‌های مشارکت و توسعه کسب‌وکار",
+            "description": "محیط محلی برای سامان‌دهی سرنخ‌ها، مخاطبان و پیگیری ارتباطات تجاری."
+          },
+          "tr": {
+            "scope": [
+              "Aday düzeni",
+              "İletişim kayıtları",
+              "Takip süreci"
+            ],
+            "service": "İş geliştirme iletişimi",
+            "audience": "İş ortaklığı ve iş geliştirme ekipleri",
+            "description": "İletişim kişileri, adaylar ve takip çalışmalarını düzenlemek için yerel bir çalışma alanı."
+          }
+        },
+        "access_url": null,
+        "icon_url": "https://www.cinento.net/images/programs/outreach-crm-icon.svg",
+        "logo_url": "https://www.cinento.net/images/programs/outreach-crm-logo.svg",
+        "cover_url": "https://www.cinento.net/images/programs/outreach-crm-cover.svg",
+        "published": true,
+        "sort_order": 12
+      }
+    ]
+  }
+}

@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
+import publishedPreview from "../../data/preview-public-content-2026-12-28.json";
 import { catalogSession, publicCatalogClient, readBoundedJson, sameOrigin, staticPrograms, validateProgram } from "../../../lib/program-catalog";
 
 export const dynamic = "force-dynamic";
@@ -7,7 +8,7 @@ const noStore = { "Cache-Control": "no-store" };
 
 export async function GET(request: NextRequest) {
   // The UI-only preview must never query or display private records.
-  if (process.env.VERCEL_ENV === "preview") return NextResponse.json({ programs: staticPrograms }, { headers: noStore });
+  if (process.env.VERCEL_ENV === "preview") return NextResponse.json(publishedPreview.catalog, { headers: { ...noStore, "X-CINENTO-Source": "published-preview-snapshot" } });
   const client = publicCatalogClient();
   if (!client) return NextResponse.json({ programs: staticPrograms }, { headers: noStore });
 

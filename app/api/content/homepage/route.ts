@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { createClient } from "@supabase/supabase-js";
 import snapshot from "../../../data/homepage.json";
+import publishedPreview from "../../../data/preview-public-content-2026-12-28.json";
 import { catalogSession, publicCatalogClient, readBoundedJson, sameOrigin } from "../../../../lib/program-catalog";
 import { previewAuth, previewAuthConfig } from "../../../../lib/site-admin-auth";
 // CINENTO Footer Manager PRO v1.0 | 2026-11-14
@@ -25,11 +26,11 @@ function previewContentConfig() {
 export async function GET() {
   if (process.env.VERCEL_ENV === "preview") {
     const config = previewContentConfig();
-    if (!config) return NextResponse.json(snapshot, { headers });
+    if (!config) return NextResponse.json(publishedPreview.homepage, { headers: { ...headers, "X-CINENTO-Source": "published-preview-snapshot" } });
     const client = createClient(config.url, config.key, { auth: { persistSession: false } });
     const { data, error } = await client.from(TABLE).select("content").eq("id", "main").maybeSingle();
-    if (error) return NextResponse.json(snapshot, { headers: { ...headers, "X-CINENTO-Source": "snapshot" } });
-    return NextResponse.json(data?.content ?? snapshot, { headers });
+    if (error || !data?.content) return NextResponse.json(publishedPreview.homepage, { headers: { ...headers, "X-CINENTO-Source": "published-preview-snapshot" } });
+    return NextResponse.json(data.content, { headers });
   }
   const client = publicCatalogClient();
   if (!client) return NextResponse.json(snapshot, { headers });

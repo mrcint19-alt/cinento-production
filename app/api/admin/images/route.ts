@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import legacyMeta from "../../../data/images.json";
+import publishedPreview from "../../../data/preview-public-content-2026-12-28.json";
 import { catalogSession, publicCatalogClient, readBoundedJson, sameOrigin } from "../../../../lib/program-catalog";
 
 export const dynamic = "force-dynamic";
@@ -26,9 +27,11 @@ function imageType(bytes: Uint8Array) {
 }
 
 export async function GET() {
+  if (process.env.VERCEL_ENV === "preview")
+    return NextResponse.json(publishedPreview.media, { headers: { "Cache-Control": "no-store", "X-CINENTO-Source": "published-preview-snapshot" } });
   const started = performance.now();
   const client = publicCatalogClient();
-  if (process.env.VERCEL_ENV === "preview" || !client)
+  if (!client)
     return NextResponse.json({ success: true, images: legacy, active: legacyMeta.active }, { headers: { "Cache-Control": "no-store" } });
   const { data, error } = await client.from(TABLE).select("url,folder,storage_path,is_active").order("created_at", { ascending: false });
   const timing = { "Server-Timing": `media-db;dur=${(performance.now() - started).toFixed(1)}` };
