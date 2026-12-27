@@ -1,6 +1,7 @@
 "use client";
 import { useState } from "react";
 import Link from "next/link";
+import LiveDiscovery, { modeLabels } from "./live-discovery";
 import { defaultSettings, demoProvider, locales, markets, services, organizations, mergeResults, reviewOpportunity, type Locale, type Settings, type Opportunity, type Review } from "../../../../lib/ai-business-demo";
 
 const copy = {
@@ -13,6 +14,7 @@ const langNames={en:"English",tr:"Türkçe",fa:"فارسی",ar:"العربية"}
 const field="mt-2 w-full min-h-11 rounded-lg border border-neutral-700 bg-neutral-950 px-3 text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-yellow-400";
 const button="min-h-11 rounded-lg border border-neutral-600 px-4 py-2 text-sm font-medium hover:bg-neutral-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-yellow-400 disabled:opacity-50";
 export default function BusinessCenter({lang, standaloneDemo = false}:{lang:Locale; standaloneDemo?:boolean}) {
+ const [liveMode,setLiveMode]=useState(!standaloneDemo);
  const t=copy[lang]; const [settings,setSettings]=useState<Settings>(defaultSettings);
  const [records,setRecords]=useState<Opportunity[]>([]);
  const [filter,setFilter]=useState<"all"|Review>("all");
@@ -36,6 +38,8 @@ export default function BusinessCenter({lang, standaloneDemo = false}:{lang:Loca
     <h1 className="text-3xl font-semibold sm:text-4xl">{t.heading}</h1>
     <p className="text-neutral-300">{t.description}</p>
    </header>
+   {!standaloneDemo&&<div className="flex flex-wrap gap-2">{modeLabels[lang].map((label,i)=><button key={i} aria-pressed={liveMode===(i===0)} className={button+(liveMode===(i===0)?" border-yellow-500 text-yellow-300":"")} onClick={()=>setLiveMode(i===0)}>{label}</button>)}</div>}
+   {liveMode&&!standaloneDemo?<LiveDiscovery lang={lang}/>:<>
    <aside className="rounded-xl border border-yellow-500/40 bg-yellow-500/10 p-4 text-yellow-100"><p className="font-semibold">{t.demo}</p><p className="mt-2 text-sm leading-6">{t.notice}</p></aside>
    <section className="rounded-2xl border border-neutral-800 bg-neutral-950 p-5 space-y-5">
     <div className="flex flex-wrap justify-between items-center gap-3"><h2 className="text-xl font-semibold">{t.provider}</h2><span className="rounded-full border border-neutral-700 px-3 py-1 text-xs text-neutral-300">{t.sample}</span></div>
@@ -64,6 +68,7 @@ export default function BusinessCenter({lang, standaloneDemo = false}:{lang:Loca
     </article>)}</div>
    </section>
    <p className="text-sm text-neutral-400">{t.disabled}</p>
+   </>}
   </div>
  </main>
 }

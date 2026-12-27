@@ -32,6 +32,10 @@ export async function proxy(request: NextRequest) {
         ((pathname === "/api/auth/recovery/callback" || pathname === "/reset-password") && request.method === "GET")) {
       return privateResponse(NextResponse.next());
     }
+    // WP-02: exact read-only discovery request; route validates administrator and origin.
+    if (pathname === "/api/ai-business/discovery" && request.method === "POST") {
+      return privateResponse(NextResponse.next());
+    }
     if (request.method !== "GET" && request.method !== "HEAD") {
       return NextResponse.json({ error: "Mutations are disabled in the UI-only preview." }, { status: 403, headers });
     }
