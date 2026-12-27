@@ -44,6 +44,10 @@ export async function proxy(request: NextRequest) {
     if (pathname === "/api/ai-business/contacts" && request.method === "POST") {
       return privateResponse(NextResponse.next());
     }
+    // WP-03.3: exact preview route; additionally gates configuration, origin and administrator.
+    if (pathname === "/api/website-assistant/chat" && request.method === "POST") {
+      return privateResponse(NextResponse.next());
+    }
     if (request.method !== "GET" && request.method !== "HEAD") {
       return NextResponse.json({ error: "Mutations are disabled in the UI-only preview." }, { status: 403, headers });
     }
