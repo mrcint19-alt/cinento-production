@@ -1,0 +1,87 @@
+[
+  {
+    "key": "karasinek",
+    "country": "TR",
+    "names": [
+      "Karasinek Film & Post Production",
+      "Karasinek Film",
+      "Karasinek Post Production"
+    ],
+    "hosts": [
+      "karasinek.com.tr"
+    ],
+    "source": "https://karasinek.com.tr/iletisim"
+  },
+  {
+    "key": "kaplan",
+    "country": "TR",
+    "names": [
+      "Kaplan Film Production",
+      "Kaplan Film"
+    ],
+    "hosts": [
+      "kaplanfilm.com"
+    ],
+    "source": "https://kaplanfilm.com/tr/iletisim.php"
+  },
+  {
+    "key": "avsar",
+    "country": "TR",
+    "names": [
+      "Avşar Film",
+      "Avsar Film"
+    ],
+    "hosts": [
+      "avsarfilm.com.tr",
+      "kurumsal.avsarfilm.com.tr"
+    ],
+    "source": "https://www.avsarfilm.com.tr/iletisim"
+  },
+  {
+    "key": "focus",
+    "country": "TR",
+    "names": [
+      "Focus Film",
+      "Fokus Film"
+    ],
+    "hosts": [
+      "focusfilm.net"
+    ],
+    "source": "https://focusfilm.net/iletisim/"
+  },
+  {
+    "key": "burc",
+    "country": "TR",
+    "names": [
+      "Burç Film",
+      "Burc Film"
+    ],
+    "hosts": [
+      "burcfilm.com"
+    ],
+    "source": "https://www.burcfilm.com/p/kunye.html"
+  },
+  {
+    "key": "uzman",
+    "country": "TR",
+    "names": [
+      "Uzman Filmcilik"
+    ],
+    "hosts": [
+      "uzmanfilmcilik.com"
+    ],
+    "source": "https://www.uzmanfilmcilik.com/"
+  },
+  {
+    "key": "sarmasik",
+    "country": "TR",
+    "names": [
+      "Sarmaşık Sanatlar",
+      "Sarmasik Sanatlar"
+    ],
+    "hosts": [
+      "sarmasiksanatlar.com"
+    ],
+    "source": "https://www.sarmasiksanatlar.com/"
+  }
+]

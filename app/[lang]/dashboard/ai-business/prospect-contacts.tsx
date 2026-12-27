@@ -1,6 +1,8 @@
 "use client";
 import type {Locale} from "../../../../lib/ai-business-demo";
 import type {ContactRecord} from "../../../../lib/ai-business-contacts";
+import {lookupCopy} from "./contact-lookup-copy";
+import type {LiveResult} from "../../../../lib/ai-business-live-contacts";
 export const contactCopy={
  en:{title:"Public business contacts",pilot:"Initial contact registry: 3 Turkish companies reviewed using public official pages. Other records need manual review. No live website or email delivery checks. CSV is a review file only, not a CRM import.",verified:"Official contact source reviewed",notFound:"No matching independently reviewed contact in this pilot. Check the reported website manually.",email:"General email",phone:"Published business phone",source:"Official contact page",date:"Source reviewed",proposal:"Suggested cooperation",selected:"Eligible approvals for CSV",export:"Export approved prospects (CSV)",proposals:{karasinek:"Post-production partnership: editing, sound, grading and VFX for international projects.",kaplan:"Explore Türkiye–Europe film co-production and project development.",avsar:"Explore film and TV co-production, distribution and digital content partnerships."}},
  tr:{title:"Herkese açık kurumsal iletişim",pilot:"İlk iletişim kaydı: 3 Türk şirketinin resmi sayfaları incelendi. Diğer kayıtlar manuel inceleme gerektirir. Canlı site veya e-posta teslimat testi yoktur. CSV yalnızca inceleme dosyasıdır, CRM aktarımı değildir.",verified:"Resmi iletişim kaynağı incelendi",notFound:"Bu pilotta eşleşen doğrulanmış iletişim yok. Kayıtlı siteyi manuel inceleyin.",email:"Genel e-posta",phone:"Yayınlanan iş telefonu",source:"Resmi iletişim sayfası",date:"Kaynak inceleme tarihi",proposal:"İş birliği önerisi",selected:"CSV için uygun onaylar",export:"Onaylı adayları dışa aktar (CSV)",proposals:{karasinek:"Uluslararası projelerde kurgu, ses, renk ve görsel efekt ortaklığı.",kaplan:"Türkiye–Avrupa film ortak yapımı ve proje geliştirme.",avsar:"Film ve dizi ortak yapımı, dağıtım ve dijital içerik iş birliği."}},
@@ -12,9 +14,12 @@ export function proposalFor(lang:Locale,record:ContactRecord|undefined){
  const p=contactCopy[lang].proposals;
  return Object.prototype.hasOwnProperty.call(p,record.key)?p[record.key as keyof typeof p]:undefined;
 }
-export default function ProspectContacts({lang,record}:{lang:Locale;record?:ContactRecord}){
- const t=contactCopy[lang];
+export default function ProspectContacts({lang,record,prior,live,eligible}:{lang:Locale;record?:ContactRecord;prior?:ContactRecord;live?:LiveResult;eligible?:boolean}){
+ const t=contactCopy[lang],l=lookupCopy[lang];
  return <div className="border-t border-neutral-700 pt-3 space-y-2 text-sm"><h4 className="font-semibold text-yellow-300">{t.title}</h4>
- {record?<><p className="text-emerald-300">{t.verified}</p><p>{t.email}: <bdi>{record.email}</bdi></p><p>{t.phone}: <bdi>{record.phone}</bdi></p><p><a className="underline text-yellow-400" href={record.source} target="_blank" rel="noopener noreferrer">{t.source}</a> · {t.date}: <bdi>{record.reviewed}</bdi></p><p>{t.proposal}: {proposalFor(lang,record)}</p></>:<p className="text-neutral-400">{t.notFound}</p>}
+ {record?<><p className="text-emerald-300">{record.mode==="live"?l.found:live?l.prior:t.verified}</p><p>{t.email}: <bdi>{record.email||l.missing}</bdi></p><p>{t.phone}: <bdi>{record.phone||l.missing}</bdi></p><p><a className="underline text-yellow-400" href={record.source} target="_blank" rel="noopener noreferrer">{t.source}</a> · {record.mode==="live"?l.date:t.date}: <bdi>{record.reviewed}</bdi></p>{proposalFor(lang,record)&&<p>{t.proposal}: {proposalFor(lang,record)}</p>}</>:<p className="text-neutral-400">{t.notFound}</p>}
+ {record?.mode==="live"&&prior&&(!record.email||!record.phone)&&<div className="text-xs text-neutral-400"><p>{l.prior} · <bdi>{prior.reviewed}</bdi></p>{!record.email&&<p>{t.email}: <bdi>{prior.email}</bdi></p>}{!record.phone&&<p>{t.phone}: <bdi>{prior.phone}</bdi></p>}</div>}
+ {live&&live.status!=="found"&&<p className="text-amber-300">{live.status==="restricted"?l.restricted:live.status==="unavailable"?l.unavailable:l.none} · <bdi>{live.checked}</bdi></p>}
+ {!eligible&&<p className="text-neutral-400">{l.manual}</p>}
  </div>;
 }
