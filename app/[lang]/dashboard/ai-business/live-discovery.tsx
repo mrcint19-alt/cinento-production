@@ -1,6 +1,8 @@
 "use client";
 import {useState} from "react";
 import type {DiscoveryCandidate,DiscoveryMarket} from "../../../../lib/ai-business-discovery";
+import ProspectEvidence, {analysisCopy} from "./prospect-analysis";
+import type {ProspectAnalysis} from "../../../../lib/ai-business-analysis";
 import type {Locale,Review} from "../../../../lib/ai-business-demo";
 export const modeLabels={
  en:["Real discovery","Sample sandbox"],
@@ -18,40 +20,59 @@ const markets=["TR","EU","GCC"] as const;
 const btn="min-h-11 rounded-lg border border-neutral-600 px-4 py-2 text-sm hover:bg-neutral-800 disabled:opacity-50";
 type Row=DiscoveryCandidate & {review:Review};
 export default function LiveDiscovery({lang}:{lang:Locale}){
- const t=c[lang]; const [market,setMarket]=useState<DiscoveryMarket>("TR");
+ const t=c[lang]; const a=analysisCopy[lang]; const [market,setMarket]=useState<DiscoveryMarket>("TR");
  const [rows,setRows]=useState<Row[]>([]); const [busy,setBusy]=useState(false);
  const [message,setMessage]=useState(t.empty as string);
  const [lastMarket,setLastMarket]=useState<DiscoveryMarket|null>(null);
+ const [analyses,setAnalyses]=useState<Record<string,ProspectAnalysis>>({});
+ const [analysisBusy,setAnalysisBusy]=useState(false);
+ const [analysisMessage,setAnalysisMessage]=useState("");
+ const orderedRows=[...rows].sort((x,y)=>(analyses[y.id]?.score??-1)-(analyses[x.id]?.score??-1));
+ async function runAnalysis(){
+  if(analysisBusy||busy||!rows.length)return;
+  setAnalysisBusy(true);setAnalysisMessage(a.busy);setAnalyses({});
+  try{
+   const ids=rows.map(r=>r.id);
+   const res=await fetch("/api/ai-business/analysis",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({ids}),cache:"no-store"});
+   if(!res.ok){setAnalysisMessage(res.status===429?t.rate:res.status===401?t.auth:a.error);return;}
+   const data=await res.json() as {provider:string;records:ProspectAnalysis[]};
+   if(data.provider!=="wikidata"||!Array.isArray(data.records)||data.records.length!==ids.length||new Set(data.records.map(r=>r.id)).size!==ids.length||data.records.some(r=>!ids.includes(r.id)))throw Error("INVALID");
+   setAnalyses(Object.fromEntries(data.records.map(r=>[r.id,r])));
+   setAnalysisMessage(a.done+(data.records.some(r=>r.creditLookup==="unavailable")?" · "+a.partial:""));
+  }catch{setAnalysisMessage(a.error);}finally{setAnalysisBusy(false);}
+ }
  async function search(){
-  if(busy)return;setBusy(true);setMessage(t.busy);
+  if(busy||analysisBusy)return;setBusy(true);setMessage(t.busy);
   try{
    const res=await fetch("/api/ai-business/discovery",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({market}),cache:"no-store"});
    if(!res.ok){setMessage(res.status===429?t.rate:res.status===401?t.auth:t.error);return;}
    const data=await res.json() as {provider:string;records:DiscoveryCandidate[]};
    if(data.provider!=="wikidata"||!Array.isArray(data.records)||data.records.length>15)throw new Error("INVALID");
    setRows(prev=>{const old=new Map(prev.map(r=>[r.id,r]));return data.records.map(r=>({...r,review:old.get(r.id)?.review??"pending"}));});
-   setLastMarket(market);
+   setLastMarket(market);setAnalyses({});setAnalysisMessage("");
    setMessage((data.records.length?t.found+": "+data.records.length:t.none));
   }catch{setMessage(t.error);}finally{setBusy(false);}
  }
  function review(id:string,state:Review){setRows(prev=>prev.map(r=>r.id===id?{...r,review:state}:r));}
  return <>
-  <aside className="rounded-xl border border-yellow-500/40 bg-yellow-500/10 p-4 text-yellow-100 space-y-2"><p className="font-semibold">WP-02.1 · Wikidata</p><p className="text-sm">{t.notice}</p><p className="text-sm">{t.scope}</p></aside>
+  <aside className="rounded-xl border border-yellow-500/40 bg-yellow-500/10 p-4 text-yellow-100 space-y-2"><p className="font-semibold">WP-02.1 / WP-02.2 · Wikidata</p><p className="text-sm">{t.notice}</p><p className="text-sm">{t.scope}</p></aside>
   <section className="rounded-2xl border border-neutral-800 bg-neutral-950 p-5 space-y-4">
    <form onSubmit={e=>{e.preventDefault();void search();}} className="flex flex-wrap gap-3 items-end">
-    <label className="text-sm flex-1 min-w-48">{t.market}<select value={market} disabled={busy} onChange={e=>setMarket(e.target.value as DiscoveryMarket)} className="mt-2 block w-full min-h-11 rounded-lg border border-neutral-700 bg-neutral-950 px-3 text-white">{markets.map((m,i)=><option key={m} value={m}>{t.markets[i]}</option>)}</select></label>
-    <button disabled={busy} className="min-h-11 rounded-lg bg-yellow-400 px-5 py-3 text-sm font-bold text-black disabled:opacity-50">{busy?t.busy:t.search}</button>
-    <button type="button" className={btn} disabled={busy} onClick={()=>{setRows([]);setLastMarket(null);setMessage(t.empty);}}>{t.reset}</button>
+    <label className="text-sm flex-1 min-w-48">{t.market}<select value={market} disabled={busy||analysisBusy} onChange={e=>setMarket(e.target.value as DiscoveryMarket)} className="mt-2 block w-full min-h-11 rounded-lg border border-neutral-700 bg-neutral-950 px-3 text-white">{markets.map((m,i)=><option key={m} value={m}>{t.markets[i]}</option>)}</select></label>
+    <button disabled={busy||analysisBusy} className="min-h-11 rounded-lg bg-yellow-400 px-5 py-3 text-sm font-bold text-black disabled:opacity-50">{busy?t.busy:t.search}</button>
+    <button type="button" className={btn} disabled={busy||analysisBusy} onClick={()=>{setRows([]);setLastMarket(null);setMessage(t.empty);setAnalyses({});setAnalysisMessage("");}}>{t.reset}</button>
    </form>
    <p role="status" className="text-sm text-neutral-300">{message}</p>
   </section>
   <section className="rounded-2xl border border-neutral-800 bg-neutral-950 p-5 space-y-4">
    <h2 className="text-xl font-semibold">{t.queue}{lastMarket&&" · "+t.markets[markets.indexOf(lastMarket)]}</h2>
-   <div className="grid gap-3 lg:grid-cols-2">{rows.map(r=><article key={r.id} className="rounded-xl border border-neutral-700 bg-black p-4 space-y-3">
+   {rows.length>0&&<div className="space-y-2"><button type="button" className={btn+" border-yellow-500/60 text-yellow-300"} disabled={busy||analysisBusy} onClick={()=>void runAnalysis()}>{analysisBusy?a.busy:a.analyze}</button><p role="status" className="text-sm text-neutral-300">{analysisMessage}</p>{Object.keys(analyses).length>0&&<p className="text-xs text-neutral-400">{a.sort}</p>}</div>}
+   <div className="grid gap-3 lg:grid-cols-2">{orderedRows.map(r=><article key={r.id} className="rounded-xl border border-neutral-700 bg-black p-4 space-y-3">
     <div className="flex flex-wrap justify-between gap-2"><h3 dir="auto" className="font-semibold">{r.name}</h3><span className="text-xs text-yellow-300">{t[r.review]}</span></div>
     <p className="text-sm text-neutral-300">{r.country} · {t[r.kind]}</p><p className="text-sm">{t.reason}</p>
     <div className="flex flex-wrap gap-4 text-sm"><a className="underline text-yellow-400" href={r.source} target="_blank" rel="noopener noreferrer">{t.source}</a><a className="underline text-yellow-400" href={r.website} target="_blank" rel="noopener noreferrer">{t.website}</a></div>
     <p className="text-xs text-neutral-400">{t.observed}: <bdi>{r.observedAt}</bdi></p>
+    {analyses[r.id]&&<ProspectEvidence lang={lang} value={analyses[r.id]}/>}
     <div className="flex gap-2">{r.review==="pending"?<><button className={btn+" text-emerald-300"} onClick={()=>review(r.id,"approved")}>{t.approve}</button><button className={btn+" text-red-300"} onClick={()=>review(r.id,"rejected")}>{t.reject}</button></>:<button className={btn} onClick={()=>review(r.id,"pending")}>{t.reopen}</button>}</div>
    </article>)}</div>
   </section>

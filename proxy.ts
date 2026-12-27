@@ -36,6 +36,10 @@ export async function proxy(request: NextRequest) {
     if (pathname === "/api/ai-business/discovery" && request.method === "POST") {
       return privateResponse(NextResponse.next());
     }
+    // WP-02.2: authenticated read-only analysis, exact route only.
+    if (pathname === "/api/ai-business/analysis" && request.method === "POST") {
+      return privateResponse(NextResponse.next());
+    }
     if (request.method !== "GET" && request.method !== "HEAD") {
       return NextResponse.json({ error: "Mutations are disabled in the UI-only preview." }, { status: 403, headers });
     }
