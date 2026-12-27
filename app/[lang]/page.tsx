@@ -3,6 +3,8 @@
  */
 import { NextRequest } from "next/server";
 import HomepageClient from "./HomepageClient";
+import ProjectAdvisor from "./advisor/project-advisor";
+import { advisorEnabled } from "../../lib/website-advisor";
 import { GET as homepageContent } from "../api/content/homepage/route";
 import { GET as homepageImages } from "../api/admin/images/route";
 import { GET as publicPrograms } from "../api/programs/route";
@@ -23,5 +25,5 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
   const catalog = programs.status === "fulfilled" ? programs.value : null;
   const initialImages = media?.success && media.images ? { ...media.images, active: media.active } : null;
   const initialPrograms = Array.isArray(catalog?.programs) ? catalog.programs : null;
-  return <HomepageClient key={lang} lang={lang} initialData={initialData} initialImages={initialImages} initialPrograms={initialPrograms} />;
+  return <HomepageClient key={lang} lang={lang} initialData={initialData} initialImages={initialImages} initialPrograms={initialPrograms} advisor={advisorEnabled(process.env.VERCEL_ENV, process.env.NODE_ENV, process.env.CINENTO_AI_DEMO_LOCAL) ? <ProjectAdvisor lang={lang} /> : undefined} />;
 }

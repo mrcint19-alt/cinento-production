@@ -341,8 +341,9 @@ function selectHomepageContent(data: HomepagePayload | null, lang: Lang): { cont
   } : selected };
 }
 
-export default function HomepageClient({ lang, initialData, initialImages, initialPrograms }: {
+export default function HomepageClient({ lang, initialData, initialImages, initialPrograms, advisor }: {
   lang: Lang; initialData: HomepagePayload | null; initialImages: UploadedImages | null; initialPrograms: FeaturedProgram[] | null;
+  advisor?: React.ReactNode;
 }) {
 
   useEffect(() => {
@@ -707,6 +708,7 @@ export default function HomepageClient({ lang, initialData, initialImages, initi
         <div className="rounded-3xl border border-[var(--site-accent)]/20 site-surface p-8 shadow-2xl md:p-10">
           <h2 className="mb-3 text-3xl font-bold text-[var(--site-accent)]">{content.contact.title}</h2>
           <p className="mb-8 text-neutral-400 leading-8">{content.contact.subtitle}</p>
+          {advisor}
           <form onSubmit={handleSubmit} className="space-y-5">
             <label className="block" htmlFor="project-name">{content.contact.namePlaceholder}</label>
             <input id="project-name" name="name" required autoComplete="name" minLength={2} maxLength={120} value={name} onChange={(e) => setName(e.target.value)} placeholder={content.contact.namePlaceholder} style={{ backgroundColor: theme.surface, color: "#fff" }} className="w-full rounded-xl border border-[var(--site-accent)]/20 px-4 py-3 placeholder-neutral-500 outline-none transition focus:border-[var(--site-accent)] focus:ring-1 focus:ring-[var(--site-accent)]" />

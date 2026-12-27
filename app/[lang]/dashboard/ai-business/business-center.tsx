@@ -2,6 +2,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import LiveDiscovery, { modeLabels } from "./live-discovery";
+import { advisorCopy } from "../../../../lib/website-advisor";
 import { defaultSettings, demoProvider, locales, markets, services, organizations, mergeResults, reviewOpportunity, type Locale, type Settings, type Opportunity, type Review } from "../../../../lib/ai-business-demo";
 
 const copy = {
@@ -37,6 +38,7 @@ export default function BusinessCenter({lang, standaloneDemo = false}:{lang:Loca
     <p className="text-sm font-semibold tracking-widest text-yellow-400">CINENTO · AI BUSINESS CENTER</p>
     <h1 className="text-3xl font-semibold sm:text-4xl">{t.heading}</h1>
     <p className="text-neutral-300">{t.description}</p>
+    {!standaloneDemo&&<a href={`/${lang}#cinento-project-advisor`} target="_blank" rel="noopener noreferrer" className="inline-flex rounded-lg border border-yellow-500/50 px-4 py-2 text-sm font-semibold text-yellow-300">{advisorCopy[lang].title} ↗</a>}
    </header>
    {!standaloneDemo&&<div className="flex flex-wrap gap-2">{modeLabels[lang].map((label,i)=><button key={i} aria-pressed={liveMode===(i===0)} className={button+(liveMode===(i===0)?" border-yellow-500 text-yellow-300":"")} onClick={()=>setLiveMode(i===0)}>{label}</button>)}</div>}
    {liveMode&&!standaloneDemo?<LiveDiscovery lang={lang}/>:<>
